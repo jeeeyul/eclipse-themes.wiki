@@ -4,4 +4,5 @@
 ![screenshot](http://jeeeyul.github.com/eclipse-themes/images/customize.png)
 
 ## v.1.0
-* Performance improved
+* Performance improved.
+* xtend/xtext dependencies are gone.
