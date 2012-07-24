@@ -1,5 +1,5 @@
 ## v1.1
-* Now User can customized active part stack color in Runtime
+* Now User can customize active part stack colors in Runtime
 
 ![screenshot](http://jeeeyul.github.com/eclipse-themes/images/customize.png)
 
