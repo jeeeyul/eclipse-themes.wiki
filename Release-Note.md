@@ -4,7 +4,7 @@
 * Part title text font can be customized.
 * More beautiful close button.
 * Small pixel bugs are gone.
-
+* Active Part Outline color can be customized.
 ## v1.1
 * Now User can customize active part stack colors in Runtime
 * Now User can customize sash width and part shadow.
