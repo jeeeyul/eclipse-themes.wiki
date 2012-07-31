@@ -1,3 +1,10 @@
+## v1.2
+* CSS Generation strategy was accepted.
+* Part title text can have shiny shadow.
+* Part title text font can be customized.
+* More beautiful close button.
+* Small pixel bugs are gone.
+
 ## v1.1
 * Now User can customize active part stack colors in Runtime
 * Now User can customize sash width and part shadow.
