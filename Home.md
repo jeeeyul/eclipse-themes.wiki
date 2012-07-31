@@ -1,1 +1,0 @@
-Welcome to the eclipse-chrome-theme wiki!
