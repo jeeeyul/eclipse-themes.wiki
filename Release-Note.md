@@ -6,6 +6,7 @@
 * Small pixel bugs are gone.
 * Part Outline color can be customized.
 * Main Toolbar gradient can be customized.
+* Choosing Color is more easy now.
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/customize-1.png)
 
