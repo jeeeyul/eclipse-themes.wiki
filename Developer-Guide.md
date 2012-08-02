@@ -1,5 +1,5 @@
 ## Warning
-This plugin contains some API contract violation. The reasons are:
+This plugin contains some API contract violations. The reasons are:
 * Very limited e4 CSS Support.
 * High cohesiveness on SWT widgets and their look.
 * Absent of officially published APIs
