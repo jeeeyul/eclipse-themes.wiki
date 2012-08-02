@@ -4,7 +4,9 @@
 * Part title text font can be customized.
 * More beautiful close button.
 * Small pixel bugs are gone.
-* Active Part Outline color can be customized.
+* Part Outline color can be customized.
+* Main Toolbar gradient can be customized.
+
 
 ## v1.1
 * Now User can customize active part stack colors in Runtime
