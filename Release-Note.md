@@ -7,6 +7,7 @@
 * Part Outline color can be customized.
 * Main Toolbar gradient can be customized.
 
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/customize-1.png)
 
 ## v1.1
 * Now User can customize active part stack colors in Runtime
