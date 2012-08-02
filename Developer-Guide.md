@@ -1,6 +1,13 @@
+## Warning
+This plugin contains some API contract violation. The reasons are:
+* Very limited e4 CSS Support.
+* High cohesiveness on SWT widgets and their look.
+* Absent of officially published APIs
+
 ## Inspect Points
 * [CSS Generation with Xtend](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/css/ChromeCSSGenerator.xtend)
 * [Rewrite CSS](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/css/RewriteChormeCSS.java)
 * [Tracing widget assignment on UI Model with E4 Event Broker](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/WidgetTracker.java)
 * [Installing E4 Model Addon](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/ChromeProcessor.java)
 * [Using xtend to define UI with high readability](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/preference/PartPage.xtend)
+* [Custom CSS Property Handler](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/css/ChromeCSSPropertyHandler.java)
