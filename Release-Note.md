@@ -1,3 +1,7 @@
+## v1.3
+* Choosing color can be done by pipette tool.
+* Some pre-defined presets are provided.
+
 ## v1.2
 * CSS Generation strategy was accepted.
 * Part title text can have shiny shadow.
