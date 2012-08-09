@@ -1,5 +1,5 @@
 ## v1.3
-* Can customize selected tab fill
+* Can customize selected tab fill and it's padding.
 * Choosing color can be done by pipette tool.
 * Some pre-defined presets are provided.
 
