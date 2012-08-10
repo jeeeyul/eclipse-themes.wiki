@@ -1,4 +1,5 @@
 ## v1.3
+* "Ocean" preset was added.
 * Improved Color Picker
 * Can customize selected tab fill and it's padding.
 * Choosing color can be done by pipette tool.
