@@ -5,6 +5,8 @@
 * Choosing color can be done by pipette tool.
 * Some pre-defined presets are provided.
 
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/color-picker.png)
+
 ## v1.2
 * CSS Generation strategy was accepted.
 * Part title text can have shiny shadow.
