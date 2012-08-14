@@ -1,6 +1,7 @@
 ## v1.4
 * You can choose MRU Visibility.
 * STS(Spring Tool suite) is supported now.
+* "Ocean" preset was added.
 
 ## v1.3
 * "Ocean" preset was added.
