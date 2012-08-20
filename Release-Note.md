@@ -1,4 +1,5 @@
 ## v1.4
+* Default font for MAC was changed to "Lucida Grande 12px"
 * You can choose MRU Visibility.
 * STS(Spring Tool suite) is supported now.
 * "Ocean" preset was added.
