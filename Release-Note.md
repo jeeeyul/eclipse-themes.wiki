@@ -1,8 +1,11 @@
 ## v1.4
+* Text Editor can show line separator, see below picture.
 * Default font for MAC was changed to "Lucida Grande 12px"
 * You can choose MRU Visibility.
 * STS(Spring Tool suite) is supported now.
 * "Ocean" preset was added.
+
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/editor-line.png)
 
 ## v1.3
 * "Ocean" preset was added.
