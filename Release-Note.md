@@ -1,4 +1,5 @@
 ## v1.5
+* You can stylize status bar now!
 * Corner Radius of Part Stack can be customized.
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/corner-radius.png)
