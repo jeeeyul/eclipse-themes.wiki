@@ -1,10 +1,10 @@
-## Altanative Install 1
+### Altanative Install 1
 1. Press <b>Ctrl(or Command) + 3</b>
 2. Type <b>Market Place</b> and <b>enter</b>.
 3. Search with keyword as <b>Jeeeyul</b>
 4. Press <b>Install button</b> next to <b>Chrome Theme</b>
 
-## Altanative Install 2
+### Altanative Install 2
 1. Copy update site URL
 <pre>https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.updatesite</pre>
 2. Select [Help] / [Install New Software...] from system menu.
