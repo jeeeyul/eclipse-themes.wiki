@@ -1,3 +1,6 @@
+If you could not install through <b>Install Button</b>, you can try other methods.
+But I want you let me know to I can fix the problems.
+
 ### Altanative Install 1
 1. Press <b>Ctrl(or Command) + 3</b>
 2. Type <b>Market Place</b> and <b>enter</b>.
