@@ -1,12 +1,15 @@
 If you could not install through <b>Install Button</b>, you can try other methods.
 But I want you let me know, so I can fix the problems.
 
-### Altanative Install 1
+### Requirements:
+* Eclipse 4.2 or above version
+
+### Alternative Install 1
 1. Select **Help > Eclipse Market Place...** in main menu.
 2. Search with keyword as <b>Jeeeyul</b> or <b>Chrome</b>.
 4. Press <b>Install button</b> next to <b>Chrome Theme</b>
 
-### Altanative Install 2
+### Alternative Install 2
 1. Copy update site URL
 <pre>https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.updatesite</pre>
 2. Select [Help] / [Install New Software...] from system menu.
