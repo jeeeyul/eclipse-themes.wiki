@@ -2,9 +2,8 @@ If you could not install through <b>Install Button</b>, you can try other method
 But I want you let me know, so I can fix the problems.
 
 ### Altanative Install 1
-1. Press <b>Ctrl(or Command) + 3</b>
-2. Type <b>Market Place</b> and <b>enter</b>.
-3. Search with keyword as <b>Jeeeyul</b>
+1. Select **Help > Eclipse Market Place...** in main menu.
+2. Search with keyword as <b>Jeeeyul</b> or <b>Chrome</b>.
 4. Press <b>Install button</b> next to <b>Chrome Theme</b>
 
 ### Altanative Install 2
