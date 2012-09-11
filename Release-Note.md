@@ -1,3 +1,6 @@
+## v1.5.1
+* You can adjust colors globally now.
+
 ## v1.5
 * You can stylize status bar now!
 * Corner Radius of Part Stack can be customized.
