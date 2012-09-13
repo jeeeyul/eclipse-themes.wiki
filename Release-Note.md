@@ -2,6 +2,8 @@
 * Better supports for Linux.
 * Now you can turn off image border for trim stack.
 
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/gtk-screenshot.png)
+
 ## v1.5.1
 * You can adjust colors globally now.
 
