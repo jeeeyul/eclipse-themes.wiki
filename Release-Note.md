@@ -1,3 +1,7 @@
+## v1.6
+* Better supports for Linux.
+* Now you can turn off image border for trim stack.
+
 ## v1.5.1
 * You can adjust colors globally now.
 
