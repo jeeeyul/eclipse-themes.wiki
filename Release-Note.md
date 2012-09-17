@@ -1,3 +1,6 @@
+## v1.6.1
+* Now user can save their own presets, and it will be shared in instances of workbench.
+
 ## v1.6
 * Better supports for Linux.
 * Now you can turn off image border for trim stack.
