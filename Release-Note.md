@@ -4,7 +4,7 @@
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/user-preset.png)
 
 ## v1.6
-* Better supports for Linux.
+* Better supports for Linux, It's testing on Debian GNOME(Clearlooks)
 * Now you can turn off image border for trim stack.
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/gtk-screenshot.png)
