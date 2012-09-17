@@ -1,6 +1,8 @@
 ## v1.6.1
 * Now user can save their own presets, and it will be shared in instances of workbench.
 
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/user-preset.png)
+
 ## v1.6
 * Better supports for Linux.
 * Now you can turn off image border for trim stack.
@@ -9,6 +11,8 @@
 
 ## v1.5.1
 * You can adjust colors globally now.
+
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/global-adjustment.png)
 
 ## v1.5
 * You can stylize status bar now!
