@@ -22,7 +22,7 @@
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/corner-radius.png)
 
 ## v1.4
-* Text Editor can show line separator, see below picture.
+* <strike>Text Editor can show line separator, see below picture.</strike> (deprecated at 1.6.1)
 * Default font for MAC was changed to "Lucida Grande 12px"
 * You can choose MRU Visibility.
 * STS(Spring Tool suite) is supported now.
