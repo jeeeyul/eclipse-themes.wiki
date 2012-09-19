@@ -1,4 +1,5 @@
 ## v1.6.1
+* Editor Lining feature was deprecated because of it's poor performance.
 * Now user can save their own presets, and it will be shared in instances of workbench.
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/user-preset.png)
