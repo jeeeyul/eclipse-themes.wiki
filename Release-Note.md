@@ -1,5 +1,6 @@
 ## v1.6.2
 * Juno SR1 is supported.
+* Ugly drag handler for perspective switcher was removed.
 This initial support is emergency support. So it may not stable and beautiful as we want :(
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.6.2/sr1.png)
