@@ -1,3 +1,7 @@
+## v1.6.2
+* Juno SR1 is supported.
+This initial support is emergency support. So it may not stable as we want :(
+
 ## v1.6.1
 * Editor Lining feature was deprecated because of it's poor performance.
 * Now user can save their own presets, and it will be shared in instances of workbench.
