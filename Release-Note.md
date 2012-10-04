@@ -1,6 +1,8 @@
 ## v1.6.2
 * Juno SR1 is supported.
-This initial support is emergency support. So it may not stable as we want :(
+This initial support is emergency support. So it may not stable and beautiful as we want :(
+
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.6.2/sr1.png)
 
 ## v1.6.1
 * Editor Lining feature was deprecated because of it's poor performance.
