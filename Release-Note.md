@@ -2,6 +2,8 @@
 ### Juno SR1
 * Perspective Spacer now have underline. 
 
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/perspecitve-spacer.png)
+
 ## v1.6.2
 * Juno SR1 is supported.
 * Ugly drag handler for perspective switcher was removed.
