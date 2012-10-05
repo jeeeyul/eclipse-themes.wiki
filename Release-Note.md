@@ -1,3 +1,6 @@
+## v1.7 (WIP)
+* [Juno SR1] Perspective Spacer now have underline. 
+
 ## v1.6.2
 * Juno SR1 is supported.
 * Ugly drag handler for perspective switcher was removed.
