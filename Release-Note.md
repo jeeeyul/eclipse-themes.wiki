@@ -2,6 +2,7 @@
 ### Juno SR1
 * Drag Handle and Frame of trim stack uses blended color with background. (If you changed background color, It requires opening new workbench window or restart to apply)
 * Perspective Spacer now have underline. 
+* Inelegant image stretching in drag handle on Linux was removed. (Tested on Debian)
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/perspective-spacer.png)
 
