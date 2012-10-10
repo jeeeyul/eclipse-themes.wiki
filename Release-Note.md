@@ -1,6 +1,9 @@
 ## v1.7 (WIP)
 ### General
 * Now user can insert custom CSS content.
+
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/custom-css.png)
+
 * Preference pages are refactored to use space more efficient.
 * Some leaks are removed from styling status bar.
 
