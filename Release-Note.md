@@ -1,6 +1,7 @@
 ## v1.7 (WIP)
 ### General
 * Now user can insert custom CSS content.
+* Preference pages are refactored to use space more efficient.
 * Some leaks are removed from styling status bar.
 
 ### Juno SR1
