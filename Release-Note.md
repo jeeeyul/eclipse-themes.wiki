@@ -1,4 +1,8 @@
 ## v1.7 (WIP)
+### General
+* Now user can insert custom CSS content.
+* Some leaks are removed from styling status bar.
+
 ### Juno SR1
 * Inelegant image stretching in drag handle on Linux was removed. (Tested on Debian)
 
@@ -8,10 +12,6 @@
 * Perspective Spacer now have underline. 
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/perspective-spacer.png)
-
-### General
-* Some leaks are removed from styling status bar.
-
 
 ## v1.6.2
 * Juno SR1 is supported.
