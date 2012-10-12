@@ -15,7 +15,7 @@
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/debian.png)
 
-<strike>* Drag Handle and Frame of trim stack uses blended color with background. (If you changed background color, It requires opening new workbench window or restart to apply)</strike>
+* <strike>Drag Handle and Frame of trim stack uses blended color with background. (If you changed background color, It requires opening new workbench window or restart to apply)</strike>
 * Perspective Spacer now have underline. 
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/perspective-spacer.png)
