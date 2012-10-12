@@ -1,5 +1,7 @@
 ## v1.7 (WIP)
 ### General
+* Preview for drag handle is provided in "Toolbar" tab.
+* Status bar configuration moved to "Others" tab.
 * Now user can insert custom CSS content.
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/custom-css.png)
