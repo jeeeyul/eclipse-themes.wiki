@@ -1,5 +1,6 @@
 ## v1.7 (WIP)
 ### General
+* Even toolbar, window and status bar have difference background color, Trim Stack Border and Drag handle on them will be rendered with appropriate colors.
 * Preview for drag handle is provided in "Toolbar" tab.
 * Status bar configuration moved to "Others" tab.
 * Now user can insert custom CSS content.
