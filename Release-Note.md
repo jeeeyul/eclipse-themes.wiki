@@ -1,6 +1,5 @@
 ## v1.7 (WIP)
 ### General
-* Even toolbar, window and status bar have difference background color, Trim Stack Border and Drag handle on them will be rendered with appropriate colors.
 * Preview for drag handle is provided in "Toolbar" tab.
 * Status bar configuration moved to "Others" tab.
 * Now user can insert custom CSS content.
@@ -11,6 +10,7 @@
 * Some leaks are removed from styling status bar.
 
 ### Juno SR1
+* Even toolbar, window and status bar have difference background color, Trim Stack Border and Drag handle on them will be rendered with appropriate colors.
 * Inelegant image stretching in drag handle on Linux was removed. (Tested on Debian)
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/debian.png)
