@@ -11,11 +11,11 @@
 
 ### Juno SR1
 * Even toolbar, window and status bar have difference background color, Trim Stack Border and Drag handle on them will be rendered with appropriate colors.
+* Drag Handle and Frame of trim stack uses blended color with background. (If you changed background color, It requires opening new workbench window or restart to apply)
 * Inelegant image stretching in drag handle on Linux was removed. (Tested on Debian)
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/debian.png)
 
-* <strike>Drag Handle and Frame of trim stack uses blended color with background. (If you changed background color, It requires opening new workbench window or restart to apply)</strike>
 * Perspective Spacer now have underline. 
 
 ![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/release-note/1.7/perspective-spacer.png)
