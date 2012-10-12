@@ -1,3 +1,5 @@
+**Eclipse 4.2.1 (Juno original release)** will not be supported soon (next major release - v1.8)
+
 ## v1.7 (WIP)
 ### General
 * Preview for drag handle is provided in "Toolbar" tab.
