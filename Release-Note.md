@@ -1,5 +1,6 @@
 ## v1.7 (WIP)
 ### General
+* Can customize visibility of text in Perspective Switcher (default: false)
 * Preview for drag handle is provided in "Toolbar" tab.
 * Status bar configuration moved to "Others" tab.
 * Now user can insert custom CSS content.
