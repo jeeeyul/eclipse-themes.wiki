@@ -1,5 +1,6 @@
 ## v1.7 (WIP)
 ### General
+* Chrome CSS Properties (chrome-*) are supported by CSS Spy for hackers.
 * Can customize visibility of text in Perspective Switcher (default: false)
 * Preview for drag handle is provided in "Toolbar" tab.
 * Status bar configuration moved to "Others" tab.
