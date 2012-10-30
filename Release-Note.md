@@ -1,5 +1,6 @@
 ## v1.7 (WIP)
 ### General
+* GDI leak was reduced.
 * Chrome CSS Properties (chrome-*) are supported by CSS Spy for hackers.
 * Can customize visibility of text in Perspective Switcher (default: false)
 * Preview for drag handle is provided in "Toolbar" tab.
