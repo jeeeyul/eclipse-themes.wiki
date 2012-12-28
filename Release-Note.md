@@ -1,6 +1,6 @@
 ## v1.7.1 (WIP)
 * Text Editor Lining Feature is back!
-It is now much more fast than before. However, Some plugins which animates Scroll bar such as [Crazy Outline](https://github.com/jeeeyul/pde-tools#crazy-outline) of [https://github.com/jeeeyul/pde-tools](PDE-Tools) will be slightly not smooth when you use lining feature.
+It is now much more *faster* than before. However, Some plugins which animates Scroll bar such as [Crazy Outline](https://github.com/jeeeyul/pde-tools#crazy-outline) of [PDE-Tools](https://github.com/jeeeyul/pde-tools) will be slightly not smooth when you use lining feature.
 
 ## v1.7
 ### General
