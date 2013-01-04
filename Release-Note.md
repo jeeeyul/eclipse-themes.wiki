@@ -5,6 +5,8 @@
 * Text Editor Lining Feature is back!
 It is now much more **faster** than before. However, Some plugins which animates Scroll bar such as [Crazy Outline](https://github.com/jeeeyul/pde-tools#crazy-outline) of [PDE-Tools](https://github.com/jeeeyul/pde-tools) will be slightly not smooth when you use lining feature.
 
+![screenshot](https://raw.github.com/jeeeyul/eclipse-themes/master/net.jeeeyul.eclipse.themes.resource/editor-line.png)
+
 ## v1.7
 ### General
 * GDI leak was reduced.
