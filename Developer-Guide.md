@@ -14,6 +14,13 @@ This plugin contains some API contract violations. The reasons are:
 * [Defining Custom UI Element](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/StyledTextElement.java) and [Providing Custom UI Element](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/StyledTextElementProvider.java).
 
 ## How to Build
+
+### Tools
+
+You needs https://github.com/jeeeyul/pde-tools to generate some codes automaticall(for instance: SharedImages.java)
+
+### Signing
+
 1. You need your own Key Store to sign build result.
 <pre>
 keytool -keystore keystore -genkey -alias YOUR_KEY_NAME
