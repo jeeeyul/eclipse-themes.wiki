@@ -1,5 +1,9 @@
+## v1.7.3 (WIP)
+* Kepler RC is supported now.
+* Got smaller size. Since xtend and xbase is accessible from eclipse repository, included libraries are gone.
+
 ## v1.7.2 (WIP)
-* Kepler is supported now.
+* Kepler M3 is supported now.
 
 ## v1.7.1
 * Text Editor Lining Feature is back!
