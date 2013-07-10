@@ -1,8 +1,11 @@
-## v1.7.3 (WIP)
+## v1.7.4 (WIP)
+* Abnormal CPU Usage for OSX was fixed.
+
+## v1.7.3
 * Kepler RC is supported now.
 * Got smaller size. Since xtend and xbase is accessible from eclipse repository, included libraries are gone.
 
-## v1.7.2 (WIP)
+## v1.7.2
 * Kepler M3 is supported now.
 
 ## v1.7.1
