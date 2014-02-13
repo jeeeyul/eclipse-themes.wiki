@@ -1,4 +1,9 @@
-## v1.7.4 (WIP)
+## v1.7.5
+* [Close Tab Button](https://github.com/jeeeyul/eclipse-themes/pull/92)
+* [Named Colors](https://github.com/jeeeyul/eclipse-themes/pull/101)
+* [Text Editor Line supports for Pydev](https://github.com/jeeeyul/eclipse-themes/pull/104)
+
+## v1.7.4
 * Abnormal CPU Usage for OSX was fixed.
 
 ## v1.7.3
