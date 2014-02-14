@@ -1,3 +1,7 @@
+## v1.7.6
+* Luna is supported!
+* Bugs in [Close Tab Button](https://github.com/jeeeyul/eclipse-themes/pull/92) was fixed.
+
 ## v1.7.5
 * [Close Tab Button](https://github.com/jeeeyul/eclipse-themes/pull/92)
 * [Named Colors](https://github.com/jeeeyul/eclipse-themes/pull/101)
