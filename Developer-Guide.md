@@ -18,20 +18,3 @@ This plugin contains some API contract violations. The reasons are:
 ### Tools
 
 You needs https://github.com/jeeeyul/pde-tools to generate some codes automaticall(for instance: SharedImages.java)
-
-### Signing
-
-1. You need your own Key Store to sign build result.
-```bash
-$ keytool -keystore keystore -genkey -alias YOUR_KEY_NAME
-```
-2. Follow keytool's instruction, it's easy. If done, you can see file "keystore" is generated.
-3. Replace "keystore" file in build project(net.jeeeyul.eclipse.themes.build) with yours. 
-4. Create "keystore.properties" on build project, insert content likes:
-```properties
-sign-alias=YOUR_KEY_NAME
-storepass=YOUR_KEY_STORE_PASSWORD
-keypass=YOUR_KEY_PASSWORD
-```
-5. Right click "release-build.launch" in build project, then select "Debug as / release-build"
-6. P2 repository will be created on "build-project/build/repo"
