@@ -11,7 +11,6 @@ This plugin contains some API contract violations. The reasons are:
 * [Installing E4 Model Addon](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/ChromeProcessor.java)
 * [Using xtend to define UI with high readability](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/preference/PartPage.xtend)
 * [Custom CSS Property Handler](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/css/ChromeCSSPropertyHandler.java)
-* [Defining Custom UI Element](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/StyledTextElement.java) and [Providing Custom UI Element](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/e4/StyledTextElementProvider.java).
 
 ## How to Build
 
