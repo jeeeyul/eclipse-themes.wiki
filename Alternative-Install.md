@@ -12,7 +12,9 @@ But I want you let me know, so I can fix the problems.
 
 ### Alternative Install 2
 1. Copy update site URL
-<pre>http://jeeeyul.github.io/update/</pre>
+```
+http://jeeeyul.github.io/update/
+```
 2. Select [Help] / [Install New Software...] from system menu.
 3. Paste URL into "Work with" Text Field, and Press Enter.
 4. Fill check "Jeeeyul's Themes" under the category "Jeeeyul's Themes", then click [Finish] Button.
