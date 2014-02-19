@@ -1,3 +1,9 @@
+## v1.7.7
+* Dependency problems are removed. It's more easy to install now.
+* You can choose colors from history.
+* Some GDI leaks are gone.
+* All my eclipse contributions are unified with one Eclipse Update Site now.
+
 ## v1.7.6
 * Luna is supported!
 * Bugs in [Close Tab Button](https://github.com/jeeeyul/eclipse-themes/pull/92) was fixed.
