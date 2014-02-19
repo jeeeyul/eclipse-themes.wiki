@@ -3,6 +3,7 @@
 * You can choose colors from history.
 * Some GDI leaks are gone.
 * All my eclipse contributions are unified with one Eclipse Update Site now.
+* Now Chrome Theme uses [SWTend](https://github.com/jeeeyul/swtend).
 
 ## v1.7.6
 * Luna is supported!
