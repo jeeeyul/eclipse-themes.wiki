@@ -133,3 +133,77 @@
     </tr>
   </tbody>
 </table>
+
+### Unselected Tab Item
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>jtab-unselected-tabs-background</td>
+      <td>Gradient</td>
+      <td>Gradient for unselected tab item</td>
+      <td>blue orange white 20% 100%</td>
+    </tr>
+    <tr>
+      <td>jtab-unselected-border-color</td>
+      <td>Gradient</td>
+      <td>Gradient for the border of unselected tab item</td>
+      <td>#000 #999 100%</td>
+    </tr>
+    <tr>
+      <td>jtab-unselected-text-shadow-color</td>
+      <td>Color</td>
+      <td>Color for the shadow of unselected tab item text</td>
+      <td>white</td>
+    </tr>
+    <tr>
+      <td>jtab-unselected-text-shadow-position</td>
+      <td>Point</td>
+      <td>Offset for the shadow of unselected tab item text</td>
+      <td>1px 1px</td>
+    </tr>
+  </tbody>
+</table>
+
+### Hovered Tab Item
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>jtab-hover-tabs-background</td>
+      <td>Gradient</td>
+      <td>Gradient for hover tab item</td>
+      <td>blue orange white 20% 100%</td>
+    </tr>
+    <tr>
+      <td>jtab-hover-border-color</td>
+      <td>Gradient</td>
+      <td>Gradient for the border of hover tab item</td>
+      <td>#000 #999 100%</td>
+    </tr>
+    <tr>
+      <td>jtab-hover-text-shadow-color</td>
+      <td>Color</td>
+      <td>Color for the shadow of hover tab item text</td>
+      <td>white</td>
+    </tr>
+    <tr>
+      <td>jtab-hover-text-shadow-position</td>
+      <td>Point</td>
+      <td>Offset for the shadow of hover tab item text</td>
+      <td>1px 1px</td>
+    </tr>
+  </tbody>
+</table>
