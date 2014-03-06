@@ -82,6 +82,17 @@
       <td>Gradient for the background of tab header</td>
       <td>red yellow #fff 50% 100%</td>
     </tr>  
-
+    <tr>
+      <td>jtab-border-color</td>
+      <td>Gradient</td>
+      <td>Gradient for the border of tab body</td>
+      <td>blue red 100%</td>
+    </tr> 
+    <tr>
+      <td>background</td>
+      <td>Color</td>
+      <td>Color for the content wrapping area of tab body</td>
+      <td>white</td>
+    </tr> 
   </tbody>
 </table>
