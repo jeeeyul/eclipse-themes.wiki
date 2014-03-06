@@ -1,5 +1,5 @@
 ### Layout
-<table style="width:100%">
+<table>
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -67,7 +67,7 @@
 </table>
 
 ### Tab Header & Tab Body
-<table style="width:100%">
+<table>
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -97,8 +97,15 @@
   </tbody>
 </table>
 
+#### sets text color of unselected tab item
+```css
+.MPartStack > CTabItem {
+	color : black;
+}
+```
+
 ### Selected Tab Item
-<table style="width:100%">
+<table>
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -135,7 +142,7 @@
 </table>
 
 ### Unselected Tab Item
-<table style="width:100%">
+<table>
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -172,7 +179,7 @@
 </table>
 
 ### Hovered Tab Item
-<table style="width:100%">
+<table>
   <thead>
     <th>Property</th>
     <th>Type</th>
