@@ -1,5 +1,5 @@
 ### Layout
-<table>
+<table style="width:100%">
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -67,7 +67,7 @@
 </table>
 
 ### Tab Header & Tab Body
-<table>
+<table style="width:100%">
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -98,7 +98,7 @@
 </table>
 
 ### Selected Tab Item
-<table>
+<table style="width:100%">
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -135,7 +135,7 @@
 </table>
 
 ### Unselected Tab Item
-<table>
+<table style="width:100%">
   <thead>
     <th>Property</th>
     <th>Type</th>
@@ -172,7 +172,7 @@
 </table>
 
 ### Hovered Tab Item
-<table>
+<table style="width:100%">
   <thead>
     <th>Property</th>
     <th>Type</th>
