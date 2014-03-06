@@ -229,3 +229,47 @@
     </tr>
   </tbody>
 </table>
+
+
+### Other CTabFolder Properties
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>jtab-close-button-color</td>
+      <td>Color</td>
+      <td>Color for close button</td>
+      <td>red</td>
+    </tr>
+    <tr>
+      <td>jtab-close-button-hot-color</td>
+      <td>Color</td>
+      <td>Hover color for close button</td>
+      <td>red</td>
+    </tr>
+    <tr>
+      <td>jtab-close-button-active-color</td>
+      <td>Color</td>
+      <td>Active color for close button</td>
+      <td>red</td>
+    </tr>
+    <tr>
+      <td>jtab-close-button-line-width</td>
+      <td>Pixel</td>
+      <td>Line width of the close button</td>
+      <td>2px</td>
+    </tr>
+    <tr>
+      <td>jtab-chevron-color</td>
+      <td>Color</td>
+      <td>Chevron color</td>
+      <td>red</td>
+    </tr>
+  </tbody>
+</table>
