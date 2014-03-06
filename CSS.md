@@ -1,3 +1,4 @@
+### Layout
 <table>
   <thead>
     <th>Property</th>
@@ -42,6 +43,24 @@
       <td>Bounds</td>
       <td>Margin for the tab body</td>
       <td>0px 4px 4px 4px</td>
+    </tr>  
+    <tr>
+      <td>jtab-shadow-color</td>
+      <td>Color</td>
+      <td>Color for the shadow of tab body</td>
+      <td>gray</td>
+    </tr>  
+    <tr>
+      <td>jtab-shadow-position</td>
+      <td>Point</td>
+      <td>Shadow offset for shadow of the tab body</td>
+      <td>2px 2px</td>
+    </tr>  
+    <tr>
+      <td>jtab-shadow-radius</td>
+      <td>Pixel</td>
+      <td>Radius for the shadow of tab body</td>
+      <td>4px</td>
     </tr>  
 
   </tbody>
