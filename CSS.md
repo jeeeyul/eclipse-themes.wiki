@@ -97,12 +97,7 @@
   </tbody>
 </table>
 
-#### sets text color of unselected tab item
-```css
-.MPartStack > CTabItem {
-	color : black;
-}
-```
+
 
 ### Selected Tab Item
 <table>
@@ -141,6 +136,13 @@
   </tbody>
 </table>
 
+#### sets text color of selected tab item
+```css
+.MPartStack > CTabItem:selected {
+	color : black;
+}
+```
+
 ### Unselected Tab Item
 <table>
   <thead>
@@ -178,6 +180,13 @@
   </tbody>
 </table>
 
+#### sets text color of unselected tab item
+```css
+.MPartStack > CTabItem {
+	color : black;
+}
+```
+
 ### Hovered Tab Item
 <table>
   <thead>
@@ -188,6 +197,12 @@
   </thead>
   
   <tbody>
+    <tr>
+      <td>jtab-hover-color</td>
+      <td>Color</td>
+      <td>Color for the text of hovered tab item</td>
+      <td>red</td>
+    </tr>
     <tr>
       <td>jtab-hover-tabs-background</td>
       <td>Gradient</td>
