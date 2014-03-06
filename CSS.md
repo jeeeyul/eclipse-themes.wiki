@@ -280,18 +280,18 @@
 Bounds Type composed with top right bottom left.
 You can skip some values:
 ```css
-	jtab-margin : 4px;
-	jtab-margin : 4px 4px 4px 4px;
+jtab-margin : 4px;
+jtab-margin : 4px 4px 4px 4px;
 ```
 
 ```css
-	jtab-margin : 4px 10px;
-	jtab-margin : 4px 10px 4px 10px;
+jtab-margin : 4px 10px;
+jtab-margin : 4px 10px 4px 10px;
 ```
 
 #### Gradient
 ```css
-	jtab-selected-border-color: red;			/* solid color */
-	jtab-selected-border-color: red white 100%; /* gradient */
-	jtab-selected-border-color: none;			/* Don't draw */
+jtab-selected-border-color: red;			/* solid color */
+jtab-selected-border-color: red white 100%; /* gradient */
+jtab-selected-border-color: none;			/* Don't draw */
 ```
