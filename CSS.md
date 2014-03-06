@@ -65,3 +65,23 @@
 
   </tbody>
 </table>
+
+### Tab Header & Tab Body
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>swt-unselected-tabs-color</td>
+      <td>Gradient</td>
+      <td>Gradient for the background of tab header</td>
+      <td>red yellow #fff 50% 100%</td>
+    </tr>  
+
+  </tbody>
+</table>
