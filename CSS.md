@@ -1,0 +1,48 @@
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>swt-tab-height</td>
+      <td>Pixel</td>
+      <td>Height of tab header</td>
+      <td>22px</td>
+    </tr>
+    <tr>
+      <td>jtab-border-radius</td>
+      <td>Pixel</td>
+      <td>Radius for border of Tab and Tab Items</td>
+      <td>4px</td>
+    </tr>
+    <tr>
+      <td>jtab-spacing</td>
+      <td>Pixel</td>
+      <td>Gap between each tab items</td>
+      <td>2px</td>
+    </tr>
+    <tr>
+      <td>jtab-item-padding</td>
+      <td>Bounds</td>
+      <td>Padding for inside area of Tab Item</td>
+      <td>0px 5px 0px 5px</td>
+    </tr>  
+    <tr>
+      <td>jtab-padding</td>
+      <td>Bounds</td>
+      <td>Padding for tab body content</td>
+      <td>2px 2px 2px 2px</td>
+    </tr>  
+    <tr>
+      <td>jtab-margin</td>
+      <td>Bounds</td>
+      <td>Margin for the tab body</td>
+      <td>0px 4px 4px 4px</td>
+    </tr>  
+
+  </tbody>
+</table>
