@@ -23,6 +23,8 @@ Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there.
 
 ### 2. Creates Extension
 **Jeeeyul's Eclips Themes** provides an extension point to append preset.
+To create an extension, create a plugin project. and add `net.jeeeyul.eclipse.themes` as a dependency.
+Than, create a extension using `net.jeeeyul.eclipse.themes.net.jeeeyul.eclipse.themes.preset` extension point.
 
 #### Extension Point
 * Identifier: net.jeeeyul.eclipse.themes.net.jeeeyul.eclipse.themes.preset
@@ -70,5 +72,4 @@ Additional Description that will be shown to users.
     </preset>
 </extension>
 ```
-
 
