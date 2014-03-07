@@ -1,4 +1,4 @@
-You can deploy *Jeeeyul's Eclipse Themes* Preset easily.
+You can deploy **Jeeeyul's Eclipse Themes** Preset easily.
 
 1. Creates a EPF file.
 2. Creates a extension which deliver your EPF file.
@@ -22,7 +22,7 @@ Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there.
 
 
 ### 2. Creates Extension
-*Jeeeyul's Eclips Themes* provides an extension point to append preset.
+**Jeeeyul's Eclips Themes** provides an extension point to append preset.
 
 #### Extension Point
 * Identifier: net.jeeeyul.eclipse.themes.net.jeeeyul.eclipse.themes.preset
@@ -57,7 +57,7 @@ Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there.
 Additional Description that will be shown to users.
 
 
-### Examples: Default Preset Example
+#### Examples: Default Preset Example
 ```xml
 <extension point="net.jeeeyul.eclipse.themes.preset">
     <preset
