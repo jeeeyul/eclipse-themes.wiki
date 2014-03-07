@@ -21,7 +21,10 @@ Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there.
 ![](images/debug-tab.png)
 
 
-### Extension Point
+### 2. Creates Extension
+*Jeeeyul's Eclips Themes* provides an extension point to append preset.
+
+#### Extension Point
 * Identifier: net.jeeeyul.eclipse.themes.net.jeeeyul.eclipse.themes.preset
 * Since: 2.0.0
 * Description: This extension point allows that providing additional presets for "Jeeeyul's Eclipse Themes".
