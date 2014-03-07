@@ -3,8 +3,6 @@
 * Since: 2.0.0
 * Description: This extension point allows that providing additional presets for "Jeeeyul's Eclipse Themes".
 
-Configuration Markup:
-
 #### Extension Point:
 ```DTD
 <!ELEMENT extension (preset+)>
@@ -26,14 +24,14 @@ Configuration Markup:
 * name - The name of custom theme preset.
 * epf - EPF file that contains settings.
 
-`description` Element:
+#### `description` Element:
 ```DTD
 <!ELEMENT description (#PCDATA)>
 ```
 Additional Description that will be shown to users.
 
 
-Examples: Default Preset Example
+### Examples: Default Preset Example
 ```xml
 <extension point="net.jeeeyul.eclipse.themes.preset">
     <preset
