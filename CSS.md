@@ -28,7 +28,7 @@
     </tr>
     <tr>
       <td>jtab-item-padding</td>
-      <td>Bounds</td>
+      <td>[Bounds](#wiki-bounds)</td>
       <td>Padding for inside area of Tab Item</td>
       <td>0px 5px 0px 5px</td>
     </tr>  
