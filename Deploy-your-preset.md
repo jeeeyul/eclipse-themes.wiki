@@ -16,7 +16,7 @@ For Windows:
 eclipse.exe -debug
 ```
 
-Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there. 
+Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there. Customize theme using preference, then see the debug tab to get EPF content.
 
 ![](images/debug-tab.png)
 
