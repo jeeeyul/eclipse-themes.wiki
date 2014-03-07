@@ -107,7 +107,9 @@ At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-rende
   </tbody>
 </table>
 
-
+Limitations:
+* `jtab-margin` ignores top margin due to CTabFolder implementation.
+* `jtab-item-padding` ignores top and bottom margin due to `swt-tab-height`.
 
 ### Selected Tab Item
 <table>
