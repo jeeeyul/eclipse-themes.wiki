@@ -4,6 +4,8 @@
 * Description: This extension point allows that providing additional presets for "Jeeeyul's Eclipse Themes".
 
 Configuration Markup:
+
+Extension Point:
 ```DTD
 <!ELEMENT extension (preset+)>
 <!ATTLIST extension
@@ -11,6 +13,8 @@ Configuration Markup:
   id    CDATA #IMPLIED
   name  CDATA #IMPLIED>
 ```
+
+`preset` Element:
 ```DTD
 <!ELEMENT preset (description)>
 <!ATTLIST preset
@@ -22,6 +26,7 @@ Configuration Markup:
 * name - The name of custom theme preset.
 * epf - EPF file that contains settings.
 
+`description` Element:
 ```DTD
 <!ELEMENT description (#PCDATA)>
 ```
