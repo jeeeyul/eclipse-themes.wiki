@@ -296,10 +296,37 @@
       <td>red</td>
     </tr>
 </table>
+example:
+```css
+.MPart.Editor StyledText{
+	jeditor-line-style: dashed;
+	jeditor-line-color: red;
+}
+```
 
 ### Window
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>jsash-width</td>
+      <td>Pixel</td>
+      <td>Gap between each parts</td>
+      <td>4px</td>
+    </tr>
+</table>
 
-
+example:
+```css
+.MPartSashContainer{
+	jsash-width: 5px;
+}
+```
 
 
 ### Types
