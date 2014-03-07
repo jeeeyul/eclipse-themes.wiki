@@ -3,7 +3,7 @@
 * Since: 2.0.0
 * Description: This extension point allows that providing additional presets for "Jeeeyul's Eclipse Themes".
 
-#### `extension` Element:
+#### 'extension' Element:
 ```DTD
 <!ELEMENT extension (preset+)>
 <!ATTLIST extension
@@ -12,7 +12,7 @@
   name  CDATA #IMPLIED>
 ```
 
-#### `preset` Element:
+#### 'preset' Element:
 ```DTD
 <!ELEMENT preset (description)>
 <!ATTLIST preset
@@ -24,7 +24,7 @@
 * name - The name of custom theme preset.
 * epf - EPF file that contains settings.
 
-#### `description` Element:
+#### 'description' Element:
 ```DTD
 <!ELEMENT description (#PCDATA)>
 ```
