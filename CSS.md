@@ -28,19 +28,19 @@
     </tr>
     <tr>
       <td>jtab-item-padding</td>
-      <td>[Bounds](#wiki-bounds)</td>
+      <td><a href="#wiki-bounds">Bounds</a></td>
       <td>Padding for inside area of Tab Item</td>
       <td>0px 5px 0px 5px</td>
     </tr>  
     <tr>
       <td>jtab-padding</td>
-      <td>Bounds</td>
+      <td><a href="#wiki-bounds">Bounds</a></td>
       <td>Padding for tab body content</td>
       <td>2px 2px 2px 2px</td>
     </tr>  
     <tr>
       <td>jtab-margin</td>
-      <td>Bounds</td>
+      <td><a href="#wiki-bounds">Bounds</a></td>
       <td>Margin for the tab body</td>
       <td>0px 4px 4px 4px</td>
     </tr>  
@@ -276,7 +276,7 @@
 
 
 ### Types
-#### Bounds
+#### >Bounds
 Bounds Type composed with top right bottom left.
 You can skip some values:
 ```css
