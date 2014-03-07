@@ -46,9 +46,19 @@ Additional Description that will be shown to users.
 ```
 ### Creating EPF File
 Launch your eclipse in debug mode
+
+For OSX:
 ```bash
 $ open -a /Applications/eclipse-luna/Eclipse.app/ --args -debug
 ```
+
+For Windows:
 ```cmd
 eclipse.exe -debug
 ```
+
+Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there. 
+
+![](images/debug-tab.png)
+
+
