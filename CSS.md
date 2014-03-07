@@ -1,3 +1,6 @@
+This documents provides description of css properties that are provided by **Jeeeyul's eclipse themes**. 
+You may need to read [CSS/SWT Mapping](https://wiki.eclipse.org/E4/CSS/SWT_Mapping) document first.
+
 ### CTabFolder Layout
 <table>
   <thead>
