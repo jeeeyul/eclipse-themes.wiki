@@ -78,13 +78,13 @@
   <tbody>
     <tr>
       <td>swt-unselected-tabs-color</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for the background of tab header</td>
       <td>red yellow #fff 50% 100%</td>
     </tr>  
     <tr>
       <td>jtab-border-color</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for the border of tab body</td>
       <td>blue red 100%</td>
     </tr> 
@@ -111,13 +111,13 @@
   <tbody>
     <tr>
       <td>swt-selected-tabs-background</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for selected tab item</td>
       <td>blue orange white 20% 100%</td>
     </tr>
     <tr>
       <td>jtab-selected-border-color</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for the border of selected tab item</td>
       <td>#000 #999 100%</td>
     </tr>
@@ -155,13 +155,13 @@
   <tbody>
     <tr>
       <td>jtab-unselected-tabs-background</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for unselected tab item</td>
       <td>blue orange white 20% 100%</td>
     </tr>
     <tr>
       <td>jtab-unselected-border-color</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for the border of unselected tab item</td>
       <td>#000 #999 100%</td>
     </tr>
@@ -205,13 +205,13 @@
     </tr>
     <tr>
       <td>jtab-hover-tabs-background</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for hover tab item</td>
       <td>blue orange white 20% 100%</td>
     </tr>
     <tr>
       <td>jtab-hover-border-color</td>
-      <td>Gradient</td>
+      <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for the border of hover tab item</td>
       <td>#000 #999 100%</td>
     </tr>
@@ -276,7 +276,7 @@
 
 
 ### Types
-#### >Bounds
+#### Bounds
 Bounds Type composed with top right bottom left.
 You can skip some values:
 ```css
