@@ -5,7 +5,7 @@
 
 Configuration Markup:
 
-Extension Point:
+#### Extension Point:
 ```DTD
 <!ELEMENT extension (preset+)>
 <!ATTLIST extension
@@ -14,7 +14,7 @@ Extension Point:
   name  CDATA #IMPLIED>
 ```
 
-`preset` Element:
+#### `preset` Element:
 ```DTD
 <!ELEMENT preset (description)>
 <!ATTLIST preset
