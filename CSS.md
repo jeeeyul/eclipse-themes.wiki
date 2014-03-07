@@ -46,13 +46,13 @@
     </tr>  
     <tr>
       <td>jtab-shadow-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for the shadow of tab body</td>
       <td>gray</td>
     </tr>  
     <tr>
       <td>jtab-shadow-position</td>
-      <td>Point</td>
+      <td><a href="#wiki-point">Point</a></td>
       <td>Shadow offset for shadow of the tab body</td>
       <td>2px 2px</td>
     </tr>  
@@ -90,7 +90,7 @@
     </tr> 
     <tr>
       <td>background</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for the content wrapping area of tab body</td>
       <td>white</td>
     </tr> 
@@ -123,13 +123,13 @@
     </tr>
     <tr>
       <td>jtab-selected-text-shadow-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for the shadow of selected tab item text</td>
       <td>white</td>
     </tr>
     <tr>
       <td>jtab-selected-text-shadow-position</td>
-      <td>Point</td>
+      <td><a href="#wiki-point">Point</a></td>
       <td>Offset for the shadow of selected tab item text</td>
       <td>1px 1px</td>
     </tr>
@@ -167,13 +167,13 @@
     </tr>
     <tr>
       <td>jtab-unselected-text-shadow-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for the shadow of unselected tab item text</td>
       <td>white</td>
     </tr>
     <tr>
       <td>jtab-unselected-text-shadow-position</td>
-      <td>Point</td>
+      <td><a href="#wiki-point">Point</a></td>
       <td>Offset for the shadow of unselected tab item text</td>
       <td>1px 1px</td>
     </tr>
@@ -199,7 +199,7 @@
   <tbody>
     <tr>
       <td>jtab-hover-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for the text of hovered tab item</td>
       <td>red</td>
     </tr>
@@ -217,13 +217,13 @@
     </tr>
     <tr>
       <td>jtab-hover-text-shadow-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for the shadow of hover tab item text</td>
       <td>white</td>
     </tr>
     <tr>
       <td>jtab-hover-text-shadow-position</td>
-      <td>Point</td>
+      <td><a href="#wiki-point">Point</a></td>
       <td>Offset for the shadow of hover tab item text</td>
       <td>1px 1px</td>
     </tr>
@@ -243,19 +243,19 @@
   <tbody>
     <tr>
       <td>jtab-close-button-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Color for close button</td>
       <td>red</td>
     </tr>
     <tr>
       <td>jtab-close-button-hot-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Hover color for close button</td>
       <td>red</td>
     </tr>
     <tr>
       <td>jtab-close-button-active-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Active color for close button</td>
       <td>red</td>
     </tr>
@@ -267,7 +267,7 @@
     </tr>
     <tr>
       <td>jtab-chevron-color</td>
-      <td>Color</td>
+      <td><a href="#wiki-color">Color</a></td>
       <td>Chevron color</td>
       <td>red</td>
     </tr>
@@ -281,17 +281,35 @@ Bounds Type composed with top right bottom left.
 You can skip some values:
 ```css
 jtab-margin : 4px;
+/* is equals to */
 jtab-margin : 4px 4px 4px 4px;
 ```
 
 ```css
 jtab-margin : 4px 10px;
+/* is equals to */
 jtab-margin : 4px 10px 4px 10px;
 ```
 
+#### Color
+HTML valid color expression. You can specify "none" to draw nothing.
+```
+jtab-selected-text-shadow-color: olive;
+jtab-selected-text-shadow-color: #000;
+jtab-selected-text-shadow-color: none;
+```
+
 #### Gradient
+Gradient type has 3 types of expression:
 ```css
 jtab-selected-border-color: red;			/* solid color */
 jtab-selected-border-color: red white 100%; /* gradient */
 jtab-selected-border-color: none;			/* Don't draw */
+```
+
+#### Point
+Point type composed with 2 pixel values:
+
+```css
+jtab-shadow-position: 4px 4px;
 ```
