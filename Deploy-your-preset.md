@@ -3,7 +3,7 @@
 * Since: 2.0.0
 * Description: This extension point allows that providing additional presets for "Jeeeyul's Eclipse Themes".
 
-#### Extension Point:
+#### `extension` Element:
 ```DTD
 <!ELEMENT extension (preset+)>
 <!ATTLIST extension
