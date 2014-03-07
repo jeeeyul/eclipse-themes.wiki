@@ -44,4 +44,11 @@ Additional Description that will be shown to users.
     </preset>
 </extension>
 ```
-jeeeyul@gmail.com
+### Creating EPF File
+Launch your eclipse in debug mode
+```bash
+$ open -a /Applications/eclipse-luna/Eclipse.app/ --args -debug
+```
+```cmd
+eclipse.exe -debug
+```
