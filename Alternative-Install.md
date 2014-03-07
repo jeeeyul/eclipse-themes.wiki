@@ -13,7 +13,7 @@ But I want you let me know, so I can fix the problems.
 ### Alternative Install 2
 1. Copy update site URL
 ```
-http://jeeeyul.github.io/update/
+http://eclipse.jeeeyul.net/update/
 ```
 2. Select [Help] / [Install New Software...] from system menu.
 3. Paste URL into "Work with" Text Field, and Press Enter.
