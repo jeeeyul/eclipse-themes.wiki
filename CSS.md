@@ -1,4 +1,4 @@
-### Layout
+### CTabFolder Layout
 <table>
   <thead>
     <th>Property</th>
@@ -273,6 +273,33 @@
     </tr>
   </tbody>
 </table>
+
+### Text Editor Lining
+<table>
+  <thead>
+    <th>Property</th>
+    <th>Type</th>
+    <th>Description</th>
+    <th>Example</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>jeditor-line-style</td>
+      <td>String</td>
+      <td>One of "none", "solid", "dashed", "dotted"</td>
+      <td>"solid"</td>
+    </tr>
+    <tr>
+      <td>jeditor-line-color</td>
+      <td><a href="#wiki-color">Color</a></td>
+      <td>Color for the underlines in text editors.</td>
+      <td>red</td>
+    </tr>
+</table>
+
+### Window
+
+
 
 
 ### Types
