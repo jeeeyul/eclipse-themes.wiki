@@ -3,6 +3,10 @@ You can deploy **Jeeeyul's Eclipse Themes** Preset easily.
 1. Creates a EPF file.
 2. Creates a extension which deliver your EPF file.
 
+Then your preset will be appear like:
+
+![](images/preset-menu.png)
+
 ### 1. Creating EPF File
 Launch your eclipse in debug mode
 
