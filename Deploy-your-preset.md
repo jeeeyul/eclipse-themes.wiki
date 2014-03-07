@@ -1,3 +1,26 @@
+You can deploy *Jeeeyul's Eclipse Themes* Preset easily.
+
+1. Creates a EPF file.
+2. Creates a extension which deliver your EPF file.
+
+### 1. Creating EPF File
+Launch your eclipse in debug mode
+
+For OSX:
+```bash
+$ open -a /Applications/eclipse-luna/Eclipse.app/ --args -debug
+```
+
+For Windows:
+```cmd
+eclipse.exe -debug
+```
+
+Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there. 
+
+![](images/debug-tab.png)
+
+
 ### Extension Point
 * Identifier: net.jeeeyul.eclipse.themes.net.jeeeyul.eclipse.themes.preset
 * Since: 2.0.0
@@ -44,21 +67,5 @@ Additional Description that will be shown to users.
     </preset>
 </extension>
 ```
-### Creating EPF File
-Launch your eclipse in debug mode
-
-For OSX:
-```bash
-$ open -a /Applications/eclipse-luna/Eclipse.app/ --args -debug
-```
-
-For Windows:
-```cmd
-eclipse.exe -debug
-```
-
-Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there. 
-
-![](images/debug-tab.png)
 
 
