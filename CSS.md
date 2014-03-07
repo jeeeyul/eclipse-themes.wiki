@@ -2,6 +2,13 @@ This documents provides description of css properties that are provided by **Jee
 You may need to read [CSS/SWT Mapping](https://wiki.eclipse.org/E4/CSS/SWT_Mapping) document first.
 
 ### CTabFolder Layout
+At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-renderer`:
+```css
+.MPartStack {
+  swt-tab-renderer:
+    url('bundleclass://net.jeeeyul.eclipse.themes/net.jeeeyul.eclipse.themes.rendering.JeeeyulsTabRenderer');
+}
+```
 <table>
   <thead>
     <th>Property</th>
