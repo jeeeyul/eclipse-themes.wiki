@@ -7,9 +7,9 @@ Configuration Markup:
 ```DTD
 <!ELEMENT extension (preset+)>
 <!ATTLIST extension
-point CDATA #REQUIRED
-id    CDATA #IMPLIED
-name  CDATA #IMPLIED>
+  point CDATA #REQUIRED
+  id    CDATA #IMPLIED
+  name  CDATA #IMPLIED>
 ```
 ```DTD
 <!ELEMENT preset (description)>
