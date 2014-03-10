@@ -288,6 +288,17 @@ Limitations:
   </tbody>
 </table>
 
+### Empty CTabFolder
+What if you are set a renderer as `net.jeeeyul.eclipse.themes.rendering.JeeeyulsTabRenderer`, Then "empty" class will be available when `CTabFolder` has no `CTabItem`
+
+```css
+.MPartStack.empty{
+    swt-unselected-tabs-color: black black 100%;
+    jtab-border-color: none;
+}
+```
+
+
 ### Text Editor Lining
 <table>
   <thead>
