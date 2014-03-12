@@ -1,6 +1,6 @@
 ## v2.0.0
 
-Everything is new now, **Jeeeyul's Eclipse Themes** is fully re-written to provide better experience.
+**Jeeeyul's Eclipse Themes** 2.0 is fully re-written to provide better experience.
 
 * Now you can customize complex gradient colors easily.
 * Chevron color can be customized.
