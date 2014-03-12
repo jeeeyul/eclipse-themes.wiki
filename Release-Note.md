@@ -7,7 +7,7 @@ I am very happy to announce wholly new version of **Jeeeyul's Eclipse Themes**. 
 * Close button line width and color can be customized.
 * You can customize tab items for "Selected", "Unselected" and "Hovered" states.
 * Various Layout Settings can be customized.
-* Editor Stack(Part Stack that contains multiple editor stack) and Empty Stack can be customized.
+* Editor Stack(Part Stack that contains multiple editor stacks) and Empty Stack can be customized.
 * Now you can access presets and settings through ![theme button](images/jtheme-icon.png) on toolbar quickly.
 * **Jeeeyul's Eclipse Themes** now provides [extensions point](https://github.com/jeeeyul/eclipse-themes/wiki/Deploy-your-preset) and [CSS properties](https://github.com/jeeeyul/eclipse-themes/wiki/CSS) to third parties. So stylizing your RCP Product or creating themes that are based on **Jeeeyul's Eclipse Themes** is easy now.
 
