@@ -9,6 +9,4 @@ To build **Jeeeyul's Eclipse Themes**, Some plugins needed:
 
 ### How does it works?
 `JThemeProcessor` installs E4 Addon `ActiveThemeTracker`
-`ActiveThemeTracker` tracing active theme, and what if **Jeeeyul's Eclipse Theme** is activated then it will re-write css through `RewriteChromeTheme`.
-
-`RewriteChromeTheme` uses Xtend template to generate css with Preference Store as a input.
+`ActiveThemeTracker` tracing active theme, and what if **Jeeeyul's Eclipse Theme** is activated then it will re-write css through `RewriteChromeTheme`. `RewriteChromeTheme` uses Xtend template to generate css with JThemePreferenceStore as a input. Generated CSS uses set-tab-rednerer as JeeeyulTabRenderer that renders part stacks.
