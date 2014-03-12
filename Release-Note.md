@@ -8,7 +8,6 @@ I am very happy to announce wholly new version of **Jeeeyul's Eclipse Themes**. 
 * You can customize tab items for "Selected", "Unselected" and "Hovered" states.
 * Various Layout Settings can be customized.
 * Now you can access presets and settings through ![theme button](images/jtheme-icon.png) on toolbar quickly.
-
-**Jeeeyul's Eclipse Themes** now provides [extensions point](https://github.com/jeeeyul/eclipse-themes/wiki/Deploy-your-preset) and [CSS properties](https://github.com/jeeeyul/eclipse-themes/wiki/CSS) to third parties.
+* **Jeeeyul's Eclipse Themes** now provides [extensions point](https://github.com/jeeeyul/eclipse-themes/wiki/Deploy-your-preset) and [CSS properties](https://github.com/jeeeyul/eclipse-themes/wiki/CSS) to third parties. So stylizing your RCP Product or creating themes that are based on mine is easy now.
 
 And [new CTabFolderRenderer](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/rendering/JeeeyulsTabRenderer.xtend) is not sub class of `CTabRendering` anymore.
