@@ -1,6 +1,6 @@
 ## v2.0.0
 
-**Jeeeyul's Eclipse Themes** 2.0 is fully re-written to provide better experience.
+I am very happy to announce wholly new version of **Jeeeyul's Eclipse Themes**. 2.0 is fully re-written to provide better experience.
 
 * Now you can customize complex gradient colors easily.
 * Chevron color can be customized.
@@ -9,3 +9,5 @@
 * Various Layout Settings can be customized.
 
 **Jeeeyul's Eclipse Themes** now provides [extensions point](https://github.com/jeeeyul/eclipse-themes/wiki/Deploy-your-preset) and [CSS properties](https://github.com/jeeeyul/eclipse-themes/wiki/CSS) to third parties.
+
+And [new CTabFolderRenderer](https://github.com/jeeeyul/eclipse-themes/blob/master/net.jeeeyul.eclipse.themes/src/net/jeeeyul/eclipse/themes/rendering/JeeeyulsTabRenderer.xtend) is not sub class of `CTabRendering` anymore.
