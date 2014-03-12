@@ -5,3 +5,6 @@ Please read [Extensions Point Description](https://github.com/jeeeyul/eclipse-th
 To build **Jeeeyul's Eclipse Themes**, Some plugins needed:
 * Xtend
 * PDE-Tools
+
+
+### How does it works?
