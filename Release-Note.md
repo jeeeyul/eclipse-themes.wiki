@@ -1,3 +1,6 @@
+## v2.0.1
+* There were huge GDI leaks in 2.0.0. I'm sorry.
+
 ## v2.0.0
 
 I am very happy to announce wholly new version of **Jeeeyul's Eclipse Themes**. 2.0 is fully re-written to provide better experience.
