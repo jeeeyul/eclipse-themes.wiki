@@ -87,7 +87,7 @@ At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-rende
   
   <tbody>
     <tr>
-      <td>swt-unselected-tabs-color</td>
+      <td>jtab-header-background</td>
       <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for the background of tab header</td>
       <td>red yellow #fff 50% 100%</td>
@@ -122,7 +122,7 @@ Limitations:
   
   <tbody>
     <tr>
-      <td>swt-selected-tabs-background</td>
+      <td>jtab-selected-tab-background</td>
       <td><a href="#wiki-gradient">Gradient</a></td>
       <td>Gradient for selected tab item</td>
       <td>blue orange white 20% 100%</td>
