@@ -155,7 +155,7 @@ Limitations:
 }
 ```
 Limitations:
-* `swt-selected-tabs-background` could not be "none".
+* `jtab-selected-tab-background` could not be "none".
 
 ### Unselected Tab Item
 <table>
