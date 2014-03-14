@@ -1,3 +1,9 @@
+## v2.1.0
+* What if you are using linux, You will love this update.
+
+![GTK](images/note-2.1.0/gtk.png)
+
+
 ## v2.0.1
 * There were huge GDI leaks in 2.0.0. I'm sorry.
 
