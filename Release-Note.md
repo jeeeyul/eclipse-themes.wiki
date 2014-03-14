@@ -1,9 +1,8 @@
 ## v2.1.0
-* What if you are using linux, You will love this update.
+* What if you are using linux, You will love this update. Search Field is not ugly anymore, border lines are rendered more beautiful in GTK now.
 * [121](https://github.com/jeeeyul/eclipse-themes/issues/121) is fixed.
 ![GTK](images/note-2.1.0/gtk.png)
-
-
+* Limn, Ocean, Hello Kitty, Adwaita are back.
 
 ## v2.0.1
 * There were huge GDI leaks in 2.0.0. I'm sorry.
