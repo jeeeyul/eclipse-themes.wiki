@@ -372,7 +372,7 @@ jtab-margin : 4px 10px 4px 10px;
 
 #### Color
 HTML valid color expression. You can specify "none" to draw nothing.
-```
+```css
 jtab-selected-text-shadow-color: olive;
 jtab-selected-text-shadow-color: #000;
 jtab-selected-text-shadow-color: none;
