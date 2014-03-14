@@ -1,4 +1,5 @@
 ## v2.1.0
+* Eclipse Luna M6 is supported!
 * What if you are using linux, You will love this update. Search Field is not ugly anymore, border lines are rendered more beautiful in GTK now.
 * [121](https://github.com/jeeeyul/eclipse-themes/issues/121) is fixed.
 * Limn, Ocean, Hello Kitty, Adwaita are back.
