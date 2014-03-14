@@ -1,7 +1,8 @@
 ## v2.1.0
 * What if you are using linux, You will love this update.
-
+* [121](https://github.com/jeeeyul/eclipse-themes/issues/121) is fixed.
 ![GTK](images/note-2.1.0/gtk.png)
+
 
 
 ## v2.0.1
