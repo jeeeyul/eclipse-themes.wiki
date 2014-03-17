@@ -1,6 +1,8 @@
 ## v2.1.1
 * `Show CSS` and `Show EPF` menu items are added.
+
 ![Show CSS](images/note-2.1.1/show-css.png)
+
 * Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
 
 ## v2.1.0
