@@ -1,3 +1,8 @@
+## v2.1.1
+* `Show CSS` and `Show EPF` menu items are added.
+![Show CSS](images/note-2.1.1/show-css.png)
+* Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
+
 ## v2.1.0
 * Eclipse Luna M6 is supported!
 * What if you are using linux, You will love this update. Search Field is not ugly anymore, border lines are rendered more beautiful in GTK now.
