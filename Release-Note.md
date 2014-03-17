@@ -1,9 +1,11 @@
+## v2.1.2 (Beta)
+* Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
+* Empty Editor Area styles are applied properly now.
+
 ## v2.1.1
 * `Show CSS` and `Show EPF` menu items are added.
 
 ![Show CSS](images/note-2.1.1/show-css.png)
-
-* Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
 
 ## v2.1.0
 * Eclipse Luna M6 is supported!
