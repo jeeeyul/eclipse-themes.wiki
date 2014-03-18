@@ -3,6 +3,7 @@
 * Empty Editor Area styles are applied properly now.
 * Turning off underlines for text editors will not use unnecessary resources anymore.
 * Now preset chooser shows tiny preview as an icon.
+
 ![Preset Chooser](images/note-2.1.2/preset-chooser.png)
 
 * Sash Configuration([#125](https://github.com/jeeeyul/eclipse-themes/issues/125)) is added.
