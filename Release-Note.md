@@ -6,6 +6,10 @@
 
 ![Sash Configuration](images/note-2.1.2/sash-config.png)
 
+* Contact Menu in Toolbar was added.
+
+![Contact](images/note-2.1.2/contact.png)
+
 ## v2.1.1
 * `Show CSS` and `Show EPF` menu items are added.
 
