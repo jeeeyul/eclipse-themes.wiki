@@ -2,6 +2,9 @@
 * Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
 * Empty Editor Area styles are applied properly now.
 * Turning off underlines for text editors will not use unnecessary resources anymore.
+* Sash Configuration([#125](https://github.com/jeeeyul/eclipse-themes/issues/125)) is added.
+
+![Sash Configuration](images/note-2.1.2/sash-config.png)
 
 ## v2.1.1
 * `Show CSS` and `Show EPF` menu items are added.
