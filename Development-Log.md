@@ -14,3 +14,4 @@ public void drawImage(Image image,
     int srcX, int srcY, int srcWidth, int srcHeight, 
     int destX, int destY, int destWidth, int destHeight)
 ```
+It provides capability to draw image with specified source region and destination region.
