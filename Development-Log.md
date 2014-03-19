@@ -27,3 +27,5 @@ I used this API to render shadows of `CTabFolder`, As a result shadow in Linux s
 So I had to write [NinePath](https://github.com/jeeeyul/swtend/blob/master/net.jeeeyul.swtend/src/net/jeeeyul/swtend/ui/NinePatch.java) in SWTend without SWT Image API Capabilities.
 
 ![Linux draw image bug](images/linux-draw-image-error.png)
+
+Mac OSX was the only OS that doesn't make headache on me.
