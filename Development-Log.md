@@ -15,3 +15,6 @@ public void drawImage(Image image,
     int destX, int destY, int destWidth, int destHeight)
 ```
 It provides capability to draw image with specified source region and destination region.
+In linux(GTK), I doesn't works properly except that source area is attached with source images boundary.
+
+![Linux draw image bug](images/linux-draw-image-error.png)
