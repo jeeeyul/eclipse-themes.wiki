@@ -1,4 +1,4 @@
-### V2.1.2
+### v2.1.2
 
 I am almost crazy about platform dependent features on SWT. Especially rendering APIs.
 
@@ -29,3 +29,17 @@ So I had to write [NinePath](https://github.com/jeeeyul/swtend/blob/master/net.j
 ![Linux draw image bug](images/linux-draw-image-error.png)
 
 Mac OSX was the only OS that doesn't make headache on me.
+
+
+### v2.0.0
+I'm pretty sure that `CTabFolderRender` is not intended to extend by 3rd party.
+Because so many things are tightly coupled.
+
+For instance, There is no way to customize toolbar background.
+Default implementations has a bug that when tab header height is not minimal value, background gradient of toolbar is not match with headers.
+
+`CTabFolderRenderer`, `CTabFolder` and `CTabItem` co-operates with so many package visible APIs.
+So I had to create a xtend extension that abstract and hide hack elegant.
+
+`CTabFolderRenderer` also have package visible methods, that I can't override.
+So I had to use various hacknologies.
