@@ -7,3 +7,8 @@ However, in Windows, Clipped area is not anti-aliased even I give `SWT.ON` to `G
 I used `Path Clipping` to fill complex gradient into rounded rectangle.
 Due to inelegant looks on Windows, I removed all codes that using `Path Clipping`.
 Now I have one more reason that why I hate Windows. 
+
+`SWT GC` has an drawImage method
+```java
+public void drawImage(Image image, int srcX, int srcY, int srcWidth, int srcHeight, int destX, int destY, int destWidth, int destHeight)
+```
