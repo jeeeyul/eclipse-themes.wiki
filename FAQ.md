@@ -8,3 +8,6 @@ What if native widgets are customized, There will be various side effects. For i
 
 #### Can I use **Jeeeyul's Eclipse Themes** to my commercial product?
 Yes, You can. However I just want to know if someone choose my theme to use stylize his product.
+
+#### Can I add my preset to **Jeeeyul's Eclipse Themes**?
+Make a pull request. I will check. Refer [Deploy Your Preset](Deploy-your-preset) document.
