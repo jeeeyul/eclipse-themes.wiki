@@ -14,6 +14,10 @@
 
 ![Contact](images/note-2.1.2/contact.png)
 
+* Now Windows user can see beautiful anti-aliased corners without border!
+
+![Windows][images/note-2.1.2/windows.png)
+
 ## v2.1.1
 * `Show CSS` and `Show EPF` menu items are added.
 
