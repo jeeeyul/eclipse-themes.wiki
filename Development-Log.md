@@ -1,0 +1,9 @@
+### V2.1.2
+
+I am almost crazy about platform dependent features on SWT. Especially rendering APIs.
+
+SWT Path is a way to abstract polygon. It can be used as clipping area.
+However, in Windows, Clipped area is not anti-aliased even I give `SWT.ON` to `GC.setAntialiasing()`
+I used `Path Clipping` to fill complex gradient into rounded rectangle.
+Due to inelegant looks on Windows, I removed all codes that using `Path Clipping`.
+Now I have one more reason that why I hate Windows. 
