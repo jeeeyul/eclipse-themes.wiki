@@ -16,5 +16,6 @@ public void drawImage(Image image,
 ```
 It provides capability to draw image with specified source region and destination region.
 In linux(GTK), I doesn't works properly except that source area is attached with source images boundary.
+I used this API to render shadows of `CTabFolder`, As a result shadow in Linux seems UGLY!
 
 ![Linux draw image bug](images/linux-draw-image-error.png)
