@@ -10,17 +10,7 @@ Then your preset will be appear like:
 ### 1. Creating EPF File
 Launch your eclipse in debug mode
 
-For OSX:
-```bash
-$ open -a /Applications/eclipse-luna/Eclipse.app/ --args -debug
-```
-
-For Windows:
-```cmd
-eclipse.exe -debug
-```
-
-Then open *Jeeeyul's Themes* Preference, You can find "Debug Tab" in there. Customize theme using preference, then see the debug tab to get EPF content.
+Then open *Jeeeyul's Themes* Preference, You can find `Show EPF` in drop down menu. Customize theme using preference, then get EPF content.
 
 ![](images/debug-tab.png)
 
