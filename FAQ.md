@@ -4,7 +4,7 @@ Customizing all widgets conflict with fundamental philosophy of SWT.
 **Jeeeyul's Eclipse Themes** only customizes Custom Widgets(Such as Canvas, CTabFolder, StyledText...)
 Custom widgets are intended to be seems same no matter what native platform is.
 
-What if native widgets are customized, There will be various side effects. For instance, consider some table based viewer. It displays dangerous items with red color, What if you change background of table to red, Then You can't see dangerous items anymore. And red color is hard coded with intention of plugin author, You can't change it with CSS.
+What if native widgets are customized, There will be various side effects. For instance, consider some table based viewer. It displays dangerous items with red color, What if you change background of table to red, Then You can't see dangerous items anymore. And red color is dynamically applied through hard coded routine with intention of plugin author, You can't change it with CSS.
 
 #### Can I use **Jeeeyul's Eclipse Themes** to my commercial product?
 Yes, You can.
