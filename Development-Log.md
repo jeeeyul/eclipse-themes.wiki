@@ -32,11 +32,9 @@ Mac OSX was the only OS that doesn't make headache on me.
 
 
 ### v2.0.0
-I'm pretty sure that `CTabFolderRender` is not intended to extend by 3rd party.
-Because so many things are tightly coupled.
+I'm pretty sure that `CTabFolderRender` is not intended to be extend by 3rd party. Because so many things are tightly coupled.
 
-For instance, There is no way to customize toolbar background.
-Default implementations has a bug that when tab header height is not minimal value, background gradient of toolbar is not match with headers.
+For instance, There is no way to customize toolbar(on the top right corner in CTabFolder) background. Default implementations has a bug that when tab header height is not minimal value, background gradient of toolbar is not match with header's one.
 
 `CTabFolderRenderer`, `CTabFolder` and `CTabItem` co-operates with so many package visible APIs.
 So I had to create a xtend extension that abstract and hide hack elegant.
