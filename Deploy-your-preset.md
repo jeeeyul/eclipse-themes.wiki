@@ -12,9 +12,6 @@ Launch your eclipse in debug mode
 
 Then open *Jeeeyul's Themes* Preference, You can find `Show EPF` in drop down menu. Customize theme using preference, then get EPF content.
 
-![](images/debug-tab.png)
-
-
 ### 2. Creates Extension
 **Jeeeyul's Eclips Themes** provides an extension point to append preset.
 To create an extension, create a plugin project. and add `net.jeeeyul.eclipse.themes` as a dependency.
