@@ -18,7 +18,7 @@ To create an extension, create a plugin project. and add `net.jeeeyul.eclipse.th
 Than, create a extension using `net.jeeeyul.eclipse.themes.preset` extension point.
 
 #### Extension Point
-* Identifier: net.jeeeyul.eclipse.themes.net.jeeeyul.eclipse.themes.preset
+* Identifier: net.jeeeyul.eclipse.themes.preset
 * Since: 2.0.0
 * Description: This extension point allows that providing additional presets for "Jeeeyul's Eclipse Themes".
 
