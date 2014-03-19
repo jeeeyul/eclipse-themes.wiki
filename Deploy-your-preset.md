@@ -37,11 +37,13 @@ Than, create a extension using `net.jeeeyul.eclipse.themes.preset` extension poi
 <!ATTLIST preset
   id   CDATA #REQUIRED
   name CDATA #REQUIRED
-  epf  CDATA #REQUIRED>
+  epf  CDATA #REQUIRED
+  icon CDATA #IMPLIED>
 ```
 * id - An unique identifier.
 * name - The name of custom theme preset.
 * epf - EPF file that contains settings.
+* icon - Specifies unique icon for this preset. The size of icon should be 16x16. If not specified, an icon will be automatically generated based on it's preset content.
 
 #### 'description' Element:
 ```DTD
