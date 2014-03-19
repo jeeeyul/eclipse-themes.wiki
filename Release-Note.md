@@ -2,7 +2,8 @@
 * Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
 * Empty Editor Area styles are applied properly now.
 * Turning off underlines for text editors will not use unnecessary resources anymore.
-* Now preset chooser shows tiny preview as an icon.
+* 3rd party preset provider can provide icons for preset.
+* Now preset chooser shows tiny preview as an icon for presets that doesn't have icon.
 
 ![Preset Chooser](images/note-2.1.2/preset-chooser.png)
 
