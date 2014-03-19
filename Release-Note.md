@@ -1,3 +1,6 @@
+## v2.1.3(Beta)
+* [Bug 213](https://github.com/jeeeyul/eclipse-themes/issues/127) was fixed.
+
 ## v2.1.2
 * Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
 * Empty Editor Area styles are applied properly now.
