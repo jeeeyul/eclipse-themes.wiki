@@ -1,10 +1,10 @@
-## Activate Custom Theme
+### Activate Custom Theme
 
 To activate **Jeeeyul's Eclipse Themes**, choose `Jeeeyul's themes - Custom Theme` in `Appearance Preference Page`. 
 
 ![screenshot: right](images/change-theme.png)
 
-## Customize
+### Customize
 
 Press ![Theme Icon](images/jtheme-icon.png) Button on main toolbar to open customize preference dialog. Or open preference dialog and select `General > Appearance > Jeeeyul's Themes`.
 
