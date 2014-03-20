@@ -1,5 +1,9 @@
 ## v2.1.3(Beta)
 * [Bug 213](https://github.com/jeeeyul/eclipse-themes/issues/127) was fixed.
+* Now you can import/export user preset.
+
+![import](images/note-2.1.3/preset-export.png)
+
 
 ## v2.1.2
 * Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
