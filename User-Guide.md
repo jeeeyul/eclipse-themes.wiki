@@ -45,7 +45,7 @@ Or you can choose `Remove` form context menu.
 
 
 #### Edit Color Stop
-You can drag **Color Stop Handle**s to adjust gradient.
+You can drag **Color Stop Handle** to adjust gradient.
 Double clicking **Color Stop Handle** will open **Color Picker** that allows you edit color for the color stop.
 
 
