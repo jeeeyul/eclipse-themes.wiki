@@ -1,4 +1,4 @@
-## v2.1.3(Beta)
+## v2.1.3
 * [[User Guide]] link was added in contact menu
 * [Bug 213](https://github.com/jeeeyul/eclipse-themes/issues/127) was fixed.
 
