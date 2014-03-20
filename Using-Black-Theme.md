@@ -11,6 +11,8 @@ Personally I don't want to break design and intention of plugin authors because 
 So, I recommand that do not customize inside world of each plugin strongly.
 It is almost close to **Disrespectful Hacking**.
 
+Yes, I love dark IDE also likes you when I using sublime or Xcode. However, I don't think that everything should have to be black.
+
 ### Example
 However, What if you still want to use black theme anyway, And you think that you can handle all side effect, Then You can easily create one through Preference Dialog.
 **Jeeeyul's Eclipse Themes** provides full functionalities to create dark themes.
