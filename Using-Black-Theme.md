@@ -5,8 +5,8 @@ Custom widgets are intended to be seems same no matter what native platform is.
 
 What if native widgets are customized, There will be various side effects. For instance, consider some table based viewer. It displays dangerous items with red color, What if you change background of table to red, Then You can't see dangerous items anymore. And red color is dynamically applied through hard coded routine with intention of plugin author, You can't change it with CSS.
 
-However, You still want to use black theme anyway. 
-Then You can easily create one through Preference Dialog.
+### Example
+However, What if you still want to use black theme anyway, Then You can easily create one through Preference Dialog.
 **Jeeeyul's Eclipse Themes** provides full functionalities to create dark themes.
 Refer [Deploy Your Preset](Deploy-your-preset) And [[CSS]] document.
 
