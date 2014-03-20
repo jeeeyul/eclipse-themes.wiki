@@ -1,3 +1,7 @@
+### Installing
+
+What if you have problems with installing through marketplace, then refer [[Alternative Install]] Guide.
+
 ### Activate Custom Theme
 
 To activate **Jeeeyul's Eclipse Themes**, choose `Jeeeyul's themes - Custom Theme` in `Appearance Preference Page`. 
