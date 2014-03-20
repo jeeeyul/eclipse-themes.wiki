@@ -8,9 +8,7 @@ Then your preset will be appear like:
 ![](images/preset-menu.png)
 
 ### 1. Creating EPF File
-Launch your eclipse in debug mode
-
-Then open *Jeeeyul's Themes* Preference, You can find `Show EPF` in drop down menu. Customize theme using preference, then get EPF content.
+Open *Jeeeyul's Themes* Preference, You can find `Show EPF` in drop down menu. Customize theme using preference, then get EPF content. Or if you saved your own user preset, you can export `.epf` file from `Preference > Appearance > Jeeeyul's Themes > Preset`.
 
 ### 2. Creates Extension
 **Jeeeyul's Eclips Themes** provides an extension point to append preset.
