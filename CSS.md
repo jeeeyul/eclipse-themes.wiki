@@ -1,6 +1,8 @@
 This documents provides description of css properties that are provided by **Jeeeyul's eclipse themes**. 
 You may need to read [CSS/SWT Mapping](https://wiki.eclipse.org/E4/CSS/SWT_Mapping) document first.
 
+All API Contracts in this document are valid at version 2.x.x.
+
 ### CTabFolder Layout
 At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-renderer`:
 ```css
