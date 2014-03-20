@@ -15,7 +15,7 @@ Yes, I love dark IDE also likes you when I using sublime or Xcode. However, I do
 
 ### Example
 However, What if you still want to use black theme anyway, And you think that you can handle all side effect, Then You can easily create one through Preference Dialog.
-**Jeeeyul's Eclipse Themes** provides full functionalities to create dark themes.
+**Jeeeyul's Eclipse Themes** provides full functionalities that are required to create dark themes.
 Refer [Deploy Your Preset](Deploy-your-preset) And [[CSS]] document.
 
 To make start quick, download below preset.
