@@ -25,3 +25,8 @@ To make start quick, download below preset.
 This preset results seems like:
 
 ![Black Example](images/black-example.png)
+
+You can import this preset through `Preference > General > Appearance > Jeeeyul's Themes > Preset`.
+You can find <kbd>import...</kbd> button in there.
+
+![import](images/preset-export.png)
