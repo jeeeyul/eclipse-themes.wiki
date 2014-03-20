@@ -57,4 +57,4 @@ You can see lock button in right of the gradient editor. With this, you can prev
 
 ### Others
 
-What if you have andy question, please [post a issue](https://github.com/jeeeyul/eclipse-themes/issues/new). And read [[FAQ]] documents also.
+What if you have any question, please [post a issue](https://github.com/jeeeyul/eclipse-themes/issues/new). And read [[FAQ]] documents also.
