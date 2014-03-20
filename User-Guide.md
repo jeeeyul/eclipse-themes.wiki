@@ -4,6 +4,8 @@ To activate **Jeeeyul's Eclipse Themes**, choose `Jeeeyul's themes - Custom Them
 
 ![screenshot: right](images/change-theme.png)
 
+- - -
+
 ### Customize
 
 Press ![Theme Icon](images/jtheme-icon.png) Button on main toolbar to open customize preference dialog. Or open preference dialog and select `General > Appearance > Jeeeyul's Themes`.
@@ -11,7 +13,7 @@ Press ![Theme Icon](images/jtheme-icon.png) Button on main toolbar to open custo
 
 ![Customize Dialog](images/customize.png)
 
-
+- - -
 
 ### Edit Gradient
 
