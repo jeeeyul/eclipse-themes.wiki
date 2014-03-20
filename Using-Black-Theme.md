@@ -20,7 +20,7 @@ Refer [Deploy Your Preset](Deploy-your-preset) And [[CSS]] document.
 
 To make start quick, download below preset.
 
-[Black Theme.epf](files/Black Theme.epf)
+* [Black Theme.epf](files/Black Theme.epf)
 
 This preset results seems like:
 
