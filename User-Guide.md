@@ -54,3 +54,7 @@ Double clicking **Color Stop Handle** will open **Color Picker** that allows you
 You can see lock button in right of the gradient editor. With this, you can prevent chainging order of color stops accidentally. With this feature, you can easily create Glossy Effect like this:
 
 ![Glossy Example](images/glossy-example.png)
+
+### Others
+
+What if you have andy question, please [post a issue](https://github.com/jeeeyul/eclipse-themes/issues/new). And read [[FAQ]] documents also.
