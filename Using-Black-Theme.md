@@ -30,3 +30,5 @@ You can import this preset through `Preference > General > Appearance > Jeeeyul'
 You can find <kbd>import...</kbd> button in there.
 
 ![import](images/preset-export.png)
+
+You may need [Eclipse Color Theme](http://eclipsecolorthemes.org) to customize syntax color in text based editor easily.
