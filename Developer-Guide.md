@@ -5,7 +5,7 @@ Please read [Extensions Point Description](https://github.com/jeeeyul/eclipse-th
 To build **Jeeeyul's Eclipse Themes**, Some tools and dependency plugins are needed:
 
 Tools:
-* Xtend
+* Xtend (2.5.3)
 * [PDE-Tools](https://github.com/jeeeyul/pde-tools)
 
 Dependencies:
