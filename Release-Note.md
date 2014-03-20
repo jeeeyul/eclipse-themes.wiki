@@ -1,5 +1,8 @@
 ## v2.1.3(Beta)
 * [Bug 213](https://github.com/jeeeyul/eclipse-themes/issues/127) was fixed.
+
+![fix 127](images/note-2.1.3/fix-127.png)
+
 * Now you can import/export user preset.
 
 ![import](images/note-2.1.3/preset-export.png)
