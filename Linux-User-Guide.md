@@ -1,9 +1,10 @@
 Eclipse 4 on GTK looks terrible. Main reason is to big widget size. You can fix it by defining gtk layout.
 
+Or just paste below code into your terminal.
 ```bash
 $ wget http://eclipse.jeeeyul.net/files/gtkrc-2.0 -O ~/.gtkrc-2.0
 ```
-And you can get eclipse looks like below:
+Then restart eclipse, And you will see eclipse looks like below:
 
 ![GTK Compact](images/gtk-compact.png)
 
