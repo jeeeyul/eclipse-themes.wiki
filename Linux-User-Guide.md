@@ -53,3 +53,6 @@ class "GtkButton" style "gtkcompactextra"
 class "GtkToolbar" style "gtkcompactextra"
 class "GtkPaned" style "gtkcompactextra"
 ```
+
+#### Resources
+* http://giallone.blogspot.kr/2013/06/eclipse-for-small-screens-on-linux.html
