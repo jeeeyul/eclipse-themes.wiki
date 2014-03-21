@@ -1,4 +1,4 @@
-Eclipse 4 on GTK looks terrible. Main reason is to big widget size.
+Eclipse 4 on GTK looks terrible. Main reason is to big widget size. You can fix it by defining gtk layout.
 
 1. Creates a GTK layout file that fits your need. (An example is provided in bottom of this document.)
 2. Define `GTK2_RC_FILES` environment variable to your custom.
