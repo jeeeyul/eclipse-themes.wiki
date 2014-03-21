@@ -1,11 +1,15 @@
-Eclipse 4 on GTK3 looks terrible. Main reason is to big widget size.
-You can 
+Eclipse 4 on GTK looks terrible. Main reason is to big widget size.
 
+1. Creates a GTK layout file that fits your need. (An example is provided in bottom of this document.)
+2. Define `GTK2_RC_FILES` environment variable to your custom.
+3. Run your eclipse.
+
+And you can get eclipse looks like below:
 
 ![GTK Compact](images/gtk-compact.png)
 
 
-```conf
+```
 style "gtkcompact" { 
  font_name="Liberation 8"
  GtkButton::defaultborder={0,0,0,0} 
