@@ -5,7 +5,6 @@ Or just paste below code into your terminal.
 $ wget http://eclipse.jeeeyul.net/files/gtkrc-2.0 -O ~/.gtkrc-2.0
 ```
 Then restart eclipse, And you will see eclipse looks like below:
-It does not affects GTK3 Applications.
 
 ![GTK Compact](images/gtk-compact.png)
 
