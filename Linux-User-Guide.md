@@ -1,8 +1,11 @@
+Eclipse 4 on GTK3 looks terrible. Main reason is to big widget size.
+You can 
+
 
 ![GTK Compact](images/gtk-compact.png)
 
 
-```
+```conf
 style "gtkcompact" { 
  font_name="Liberation 8"
  GtkButton::defaultborder={0,0,0,0} 
