@@ -1,9 +1,13 @@
 ## v2.1.4 (beta)
 
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=9&page=1&state=closed)
-* Ruler color of Text editor can be customized now. It displays a link to [Eclipse Color Theme](http://eclipsecolorthemes.org) preference page link if installation detected.
+* Ruler color of Text editor can be customized with previewing now. It displays a link to [Eclipse Color Theme](http://eclipsecolorthemes.org) preference page link if installation detected.
 
-![confg ruler](images/note-2.1.4/ruler-config.png)
+![config ruler](images/note-2.1.4/ruler-config.png)
+
+* A new preset **Cloud Space** was added.
+
+![Cloud Space](images/note-2.1.4/cloud-space.png)
 
 
 ## v2.1.3
