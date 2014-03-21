@@ -8,7 +8,6 @@ And you can get eclipse looks like below:
 
 ![GTK Compact](images/gtk-compact.png)
 
-
 #### Example Layout File
 
 ```
@@ -56,3 +55,6 @@ class "GtkPaned" style "gtkcompactextra"
 
 #### Resources
 * http://giallone.blogspot.kr/2013/06/eclipse-for-small-screens-on-linux.html
+
+
+I am not good at linux and GTK. If you have better example or explanation. Please update this document.
