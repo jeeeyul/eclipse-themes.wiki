@@ -38,16 +38,16 @@ style "gtkcompact" {
  GtkTreeView::expander-size=8 
  GtkTreeView::fixed-height-mode=TRUE 
  GtkWidget::focuspadding=1 
- xthickness=1 
- ythickness=1
+ xthickness=2 
+ ythickness=2
 } 
+ 
  
 class "GtkWidget" style "gtkcompact"
  
 style "gtkcompactextra" { 
  xthickness=0 ythickness=0 
 } 
-
 class "GtkButton" style "gtkcompactextra"
 class "GtkToolbar" style "gtkcompactextra"
 class "GtkPaned" style "gtkcompactextra"
