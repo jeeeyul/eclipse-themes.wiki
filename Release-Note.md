@@ -1,4 +1,4 @@
-## v2.1.4 (beta)
+## v2.1.4
 
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=9&page=1&state=closed)
 * Ruler color of Text editor can be customized with previewing now. It displays a link to [Eclipse Color Theme](http://eclipsecolorthemes.org) preference page link if installation detected.
