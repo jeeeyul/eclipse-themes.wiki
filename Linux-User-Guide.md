@@ -30,12 +30,12 @@ style "gtkcompact" {
  ythickness=1
 } 
  
- 
 class "GtkWidget" style "gtkcompact"
  
 style "gtkcompactextra" { 
  xthickness=0 ythickness=0 
 } 
+
 class "GtkButton" style "gtkcompactextra"
 class "GtkToolbar" style "gtkcompactextra"
 class "GtkPaned" style "gtkcompactextra"
