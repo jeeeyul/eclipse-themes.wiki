@@ -9,7 +9,7 @@
 
 ![Cloud Space](images/note-2.1.4/cloud-space.png)
 
-* Now customized GTK theme will be detected by **Jeeeyul's Themes**. It means, part stack header can be smaller. Read details in [[Linux User Guide]].
+* Now customized OS themes will be detected by **Jeeeyul's Themes**. It means, part stack header in Linux GTK can be smaller. Read details in [[Linux User Guide]].
 
 ![GTK Compact](images/note-2.1.4/gtk-compact.png)
 
