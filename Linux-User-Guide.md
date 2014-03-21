@@ -4,7 +4,7 @@ Or just paste below code into your terminal.
 ```bash
 $ wget http://eclipse.jeeeyul.net/files/gtkrc-2.0 -O ~/.gtkrc-2.0
 ```
-Then restart eclipse, And you will see eclipse looks like below:
+Then restart eclipse, and reset **Jeeeyul's Themes Settings** or choose other preset then you will see eclipse looks like below:
 
 ![GTK Compact](images/gtk-compact.png)
 
