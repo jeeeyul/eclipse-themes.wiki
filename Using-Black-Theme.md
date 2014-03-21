@@ -8,7 +8,8 @@ What if native widgets are customized, There will be various side effects. For i
 Similar problem occurs every places in Eclipse. (Such as Label Decorators.)
 
 Personally I don't want to break design and intention of plugin authors because that I honor them.
-So, I recommand that do not customize inside world of each plugin strongly.
+
+So, I strongly recommend that do not customize inside world of each plugin.
 It is almost close to **Disrespectful Hacking**.
 
 Yes, I love dark IDE also likes you when I using sublime or Xcode. However, I don't think that everything should have to be black.
