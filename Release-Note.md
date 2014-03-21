@@ -1,3 +1,6 @@
+## v2.1.5 (beta)
+* See [All Fixed Issues)(https://github.com/jeeeyul/eclipse-themes/issues?milestone=10&page=1&state=closed)
+
 ## v2.1.4
 
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=9&page=1&state=closed)
