@@ -1,3 +1,7 @@
+
+![GTK Compact](images/gtk-compact.png)
+
+
 ```
 style "gtkcompact" { 
  font_name="Liberation 8"
