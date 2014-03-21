@@ -1,6 +1,7 @@
 ## v2.1.5 (beta)
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=10&page=1&state=closed).
 * Linux user can see a link to [[Linux User Guide]] in `Part Stacks` > `Layout` settings page.
+* Enelegant broken image border of trim stack on Linux was removed.
 
 ## v2.1.4
 
