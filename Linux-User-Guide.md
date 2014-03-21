@@ -1,4 +1,4 @@
-Eclipse 4 on GTK looks terrible. Main reason is to big widget size. You can fix it by defining gtk layout.
+Eclipse 4 on GTK looks terrible. Main reason is to big widget size. You can fix it by defining gtk 2.0 layout.
 
 Or just paste below code into your terminal.
 ```bash
