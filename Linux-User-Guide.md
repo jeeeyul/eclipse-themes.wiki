@@ -9,6 +9,8 @@ And you can get eclipse looks like below:
 ![GTK Compact](images/gtk-compact.png)
 
 
+#### Example Layout File
+
 ```
 style "gtkcompact" { 
  font_name="Liberation 8"
