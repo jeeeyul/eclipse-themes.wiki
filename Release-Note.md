@@ -1,3 +1,11 @@
+## v2.1.4
+
+* See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=9&page=1&state=closed)
+* Ruler color of Text editor can be customized now.
+
+![confg ruler](images/note-2.1.4/ruler-config.png]
+
+
 ## v2.1.3
 * [[User Guide]] link was added in contact menu
 * [Bug 213](https://github.com/jeeeyul/eclipse-themes/issues/127) was fixed.
