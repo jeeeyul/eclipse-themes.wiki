@@ -5,6 +5,8 @@
 * High CPU Consument(#136) on OSX was removed.
 * Now you can customize background color of Part Stack.
 
+![Part Background](images/note-2.1.5/part-stack-background.png)
+
 ## v2.1.4
 
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=9&page=1&state=closed)
