@@ -3,6 +3,7 @@
 * Linux user can see a link to [[Linux User Guide]] in `Part Stacks` > `Layout` settings page.
 * Enelegant broken image border of trim stack on Linux was removed.
 * High CPU Consument(#136) on OSX was removed.
+* Now you can customize background color of Part Stack.
 
 ## v2.1.4
 
