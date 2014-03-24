@@ -1,3 +1,8 @@
+## v2.1.6
+* The preset **Retro** was added.
+
+![Retoro](images/note-2.1.6/retro.png)
+
 ## v2.1.5
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=10&page=1&state=closed).
 * Linux user can see a link to [[Linux User Guide]] in `Part Stacks` > `Layout` settings page.
