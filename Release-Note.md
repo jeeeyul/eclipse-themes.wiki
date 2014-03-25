@@ -1,7 +1,15 @@
-## v2.1.6
+## v2.1.6 (beta)
 * The preset **Retro** was added.
 
 ![Retoro](images/note-2.1.6/retro.png)
+
+* There is automatic download wizard for Linux/GTK user now.
+
+![menu](images/note-2.1.6/linux-fix-menu.png)
+
+![wizard](images/note-2.1.6/linux-fix-wizard.png)
+
+
 
 ## v2.1.5
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=10&page=1&state=closed).
