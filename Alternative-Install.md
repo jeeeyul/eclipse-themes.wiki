@@ -19,3 +19,11 @@ http://eclipse.jeeeyul.net/update/
 3. Paste URL into "Work with" Text Field, and Press Enter.
 4. Fill check "Jeeeyul's Themes" under the category "Jeeeyul's Themes", then click [Finish] Button.
 5. After installation, Open Preference Dialog Page, Choose "Appearance" node, then select "Jeeeyul's Theme - Chrome" as Theme.
+
+### Offline Installation
+1. You can download entire update site from https://github.com/jeeeyul/jeeeyul.github.io/releases.
+2. Download update site from link above.
+3. Choose `Help` > `Install New Software...` from menu.
+4. Press <kbd>Add...</kbd> button.
+5. Press <kbd>Archive...</kbd> button and choose downloaded zip file.
+
