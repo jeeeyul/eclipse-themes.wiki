@@ -1,4 +1,4 @@
-## v2.1.6 (beta)
+## v2.1.6
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=11&page=1&state=closed).
 * You can choose other themes from toolbar.
 * Active preset or active theme is now marked as checked in toolbar menu.
