@@ -4,7 +4,7 @@
 
 ![Retoro](images/note-2.1.6/retro.png)
 
-* There is automatic download wizard for Linux/GTK user now.
+* Automatic `Linux/GTK2 Runtime Configuration` Download wizard for Linux users.
 
 ![menu](images/note-2.1.6/linux-fix-menu.png)
 
