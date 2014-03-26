@@ -25,5 +25,5 @@ http://eclipse.jeeeyul.net/update/
 2. Download update site from link above.
 3. Choose `Help` > `Install New Software...` from menu.
 4. Press <kbd>Add...</kbd> button.
-5. Press <kbd>Archive...</kbd> button and choose downloaded zip file.
+5. Press <kbd>Archive...</kbd> button and choose downloaded zip file. What if did unzip that archive file, then press <kbd>Local...</kbd> and choose uncompressed folder.
 
