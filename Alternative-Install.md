@@ -22,8 +22,11 @@ http://eclipse.jeeeyul.net/update/
 
 ### Offline Installation
 1. You can download entire update site from https://github.com/jeeeyul/jeeeyul.github.io/releases.
-2. Download update site from link above.
+2. Download update site from link above and unzip it.
 3. Choose `Help` > `Install New Software...` from menu.
 4. Press <kbd>Add...</kbd> button.
-5. Press <kbd>Archive...</kbd> button and choose downloaded zip file. What if did unzip that archive file, then press <kbd>Local...</kbd> and choose uncompressed folder. (OSX automatically unzip downloaded zip files)
+5. Press <kbd>Local...</kbd> and choose `uncompressed folder/update`.
+6. If you want, give a name for it.
+7. Press <kbd>OK</kbd> button.
+8. Now you can install.
 
