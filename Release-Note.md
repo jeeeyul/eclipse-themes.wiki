@@ -1,4 +1,5 @@
 ## v2.1.6 (beta)
+* See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=11&page=1&state=closed).
 * The preset **Retro** was added.
 
 ![Retoro](images/note-2.1.6/retro.png)
