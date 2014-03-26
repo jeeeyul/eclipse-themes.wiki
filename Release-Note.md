@@ -1,8 +1,18 @@
 ## v2.1.6 (beta)
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=11&page=1&state=closed).
-* The preset **Retro** was added.
+* You can choose other themes from toolbar.
+* Active preset or active theme is not marked as selected in toolbar menu.
+
+![active preset](images/note-2.1.6/active-preset.png)
+
+* The preset **Retro** was added. It's a balanced preset between classic eclipse (3.x) and new one.
 
 ![Retoro](images/note-2.1.6/retro.png)
+
+* There are 3 more batch tasks in Gradient Editor.
+
+![gradient batch task](images/note-2.1.6/gradient-batch-tasks.png)
+
 
 * Automatic `Linux/GTK2 Runtime Configuration` Download wizard for Linux users.
 
