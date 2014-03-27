@@ -39,3 +39,5 @@ You may need [Eclipse Color Theme](http://eclipsecolorthemes.org) to customize s
 There are several dark themes that provided by others:
 * [Moonrise UI Theme](https://github.com/guari/eclipse-ui-theme)
 * Eclipse Luna M6 ships `Dark Theme`.
+
+> If you find other solutions, then please add it.
