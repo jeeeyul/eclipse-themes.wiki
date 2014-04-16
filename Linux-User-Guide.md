@@ -24,6 +24,13 @@ Then restart your eclipse.
 ![GTK Compact](images/gtk-compact.png)
 
 
+### Undoing
+
+What if you want to revert GTK configuration, Just remove `~/gtkrc-2.0` file.
+```bash
+$ rm ~/.gtkrc-2.0
+```
+
 ### Feedback
 
 I am not good at linux and GTK. If you have better example or explanation. Please update this document.
