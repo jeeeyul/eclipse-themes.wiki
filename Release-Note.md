@@ -1,3 +1,7 @@
+## v2.1.7
+* See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=12&page=1&state=closed).
+* New theme chooser icon(![new icon](images/jtheme-icon.png)) on toolbar.
+
 ## v2.1.6
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=11&page=1&state=closed).
 * You can choose other themes from toolbar.
