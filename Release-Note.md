@@ -1,6 +1,7 @@
 ## v2.1.7 (WIP)
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=12&page=1&state=closed).
 * [#158](https://github.com/jeeeyul/eclipse-themes/issues/158) New theme chooser icon(![new icon](images/jtheme-icon.png)) on toolbar.
+* [#159](https://github.com/jeeeyul/eclipse-themes/issues/159) Now [Edit Box](https://github.com/Nodeclipse/EditBox) plugin is supported.
 
 
 ## v2.1.6
