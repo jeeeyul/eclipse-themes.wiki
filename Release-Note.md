@@ -5,6 +5,13 @@
 
 ![editbox](images/note-2.1.7/editbox.png)
 
+* [#157](https://github.com/jeeeyul/eclipse-themes/issues/157) Now user can save current settings to existing user preset also not rather than creating new one.
+
+![preset](images/note-2.1.7/preset.png)
+
+* `Color Well` and `Gradient Editor` are visually improved.
+
+![color-well](images/note-2.1.7/color-well.png)
 
 ## v2.1.6
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=11&page=1&state=closed).
