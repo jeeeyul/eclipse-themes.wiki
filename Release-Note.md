@@ -1,7 +1,7 @@
 ## v2.1.8 (WIP)
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
 
-### CSS Property
+#### CSS Property
 * `jtab-use-ellipses` was added. To show ellipses(...) when truncate tab item text set it as `true`.
 
 
