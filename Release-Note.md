@@ -1,4 +1,4 @@
-## v2.1.8 (WIP)
+## v2.1.8 (Beta)
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
 * `Use ellipses` option was added on `Parts` > `Layout` settings.
 * When there is not enough space to show all tab items, each tab item will be truncated to show more items as many as possible.
