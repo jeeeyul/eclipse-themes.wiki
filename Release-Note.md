@@ -2,6 +2,7 @@
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
 * `Use ellipses` option was added on `Parts` > `Layout` settings.
 * When there is not enough space to show all tab items, each tab item will be truncated to show more items as many as possible.
+* Now Mnemonics in tab items are rendered properly. 
 
 #### CSS Property
 * `jtab-use-ellipses` was added. To show ellipses(...) when truncate tab item text set it as `true`.
