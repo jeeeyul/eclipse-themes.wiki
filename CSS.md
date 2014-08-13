@@ -105,7 +105,13 @@ At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-rende
       <td><a href="#wiki-color">Color</a></td>
       <td>Color for the content wrapping area of tab body</td>
       <td>white</td>
-    </tr> 
+    </tr>
+    <tr>
+      <td>jtab-use-ellipses</td>
+      <td>Boolean</td>
+      <td>Whether shows ellipses for truncated tab item text</td>
+      <td>true</td>
+    </tr>
   </tbody>
 </table>
 
