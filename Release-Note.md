@@ -17,6 +17,10 @@
 ![Ugly Range](images/note-2.1.8/ugly-range.png)
 ![Pretty Range](images/note-2.1.8/pretty-range.png)
 
+* Now easily can re-write hue of all colors, It's very convenience when you create new preset which based on other one.
+
+![Re-write hue](images/note-2.1.8/rewrite-hue.png)
+
 ## v2.1.7
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=12&page=1&state=closed).
 * [#158](https://github.com/jeeeyul/eclipse-themes/issues/158) New theme chooser icon(![new icon](images/jtheme-icon.png)) on toolbar.
