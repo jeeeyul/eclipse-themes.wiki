@@ -13,10 +13,15 @@
 * Built-in presets are categorized.
 * Mario's presets are added.
 * Drag handle is rendered more properly when it is placed on toolbar that has complex gradient background.
+* When customized ruler color setted for text editors, range indicator is looks much better now.
 
-#### CSS Property
-* `jtab-use-ellipses` was added. To show ellipses(...) when truncate tab item text set it as `true`.
+Before:
 
+![Ugly Range](images/note-2.1.8/ugly-range.png)
+
+Now:
+
+![Pretty Range](images/note-2.1.8/pretty-range.png)
 
 ## v2.1.7
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=12&page=1&state=closed).
