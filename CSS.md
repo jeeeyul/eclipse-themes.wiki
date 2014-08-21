@@ -107,9 +107,21 @@ At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-rende
       <td>white</td>
     </tr>
     <tr>
+      <td>jtab-truncate-tab-items</td>
+      <td>Boolean</td>
+      <td>Truncates Tab Items to show more Tab Items.</td>
+      <td>true</td>
+    </tr>
+    <tr>
       <td>jtab-use-ellipses</td>
       <td>Boolean</td>
       <td>Whether shows ellipses for truncated tab item text</td>
+      <td>true</td>
+    </tr>
+    <tr>
+      <td>jtab-minimum-characters</td>
+      <td>Boolean</td>
+      <td>Miniumum character count to truncate.</td>
       <td>true</td>
     </tr>
   </tbody>
