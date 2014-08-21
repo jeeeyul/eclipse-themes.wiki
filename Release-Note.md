@@ -10,6 +10,7 @@
 * Now importing user preset feature(.EPF) allows importing multiple files at once.
 * Built-in presets are categorized.
 * Mario's presets are added.
+* Drag handle is rendered more properly when it is placed on toolbar that has complex gradient background.
 
 #### CSS Property
 * `jtab-use-ellipses` was added. To show ellipses(...) when truncate tab item text set it as `true`.
