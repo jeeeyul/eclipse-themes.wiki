@@ -1,7 +1,11 @@
 ## v2.1.8 (Beta)
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
 * When there is not enough space to show all tab items, each tab item will be truncated to show more items as many as possible.
-* `Use ellipses` option was added on `Parts` > `Layout` settings.
+
+![Truncate Tab Items](images/note-2.1.8/truncate.png)
+![Truncate Tab Items](images/note-2.1.8/truncate-settings.png)
+
+
 * Now Mnemonics in tab items are rendered properly. 
 * Now importing user preset feature(.EPF) allows importing multiple files at once.
 * Built-in presets are categorized.
