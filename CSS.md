@@ -120,8 +120,8 @@ At first of all, to use `JeeeyulTabRenderer`, you have to specify `swt-tab-rende
     </tr>
     <tr>
       <td>jtab-minimum-characters</td>
-      <td>Boolean</td>
-      <td>Miniumum character count to truncate.</td>
+      <td>Int (1 ~ 4)</td>
+      <td>Minimum character count to truncate.</td>
       <td>true</td>
     </tr>
   </tbody>
