@@ -103,6 +103,8 @@
 
 ![rewrite hue](images/note-2.1.3/rewrite-hue.png)
 
+* GDI Leaks are eleminated.
+
 ## v2.1.2
 * Hiding Tab Border doesn't hide hover and unselected tab item's border anymore.
 * Empty Editor Area styles are applied properly now.
