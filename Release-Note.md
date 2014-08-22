@@ -1,4 +1,4 @@
-## v2.1.8 (Beta)
+## v2.1.8
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
 * When there is not enough space to show all tab items, each tab item will be truncated to show more items as many as possible, looks like:
 
