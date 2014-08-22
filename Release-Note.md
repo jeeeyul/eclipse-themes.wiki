@@ -14,7 +14,9 @@
 * Mario's presets are added.
 * Drag handle is rendered more properly when it is placed on toolbar that has complex gradient background.
 * When customized ruler color setted for text editors, range indicator is looks much better now:
+
 ![Ugly Range](images/note-2.1.8/ugly-range.png)
+
 ![Pretty Range](images/note-2.1.8/pretty-range.png)
 
 * Now easily can re-write hue of all colors, It's very convenience when you create new preset which based on other one.
