@@ -1,3 +1,18 @@
+## v2.1.9 (beta)
+### Named Colors
+There are several named colors that refers Eclipse Text Editor Preference:
+* jtexteditor-background
+* jtexteditor-foreground
+* jtexteditor-selection-background
+* jtexteditor-selection-foreground
+
+Can be used as:
+```css
+Section StyleText {
+   background: jtexteditor-background;
+}
+```
+
 ## v2.1.8
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
 * When there is not enough space to show all tab items, each tab item will be truncated to show more items as many as possible, looks like:
