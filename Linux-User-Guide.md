@@ -1,6 +1,8 @@
 Eclipse 4 on Linux GTK looks terrible. Main reason is to **Huge widget size**. You can fix it by defining gtk 2.0 layout.
 
-### Easy Fix
+### Huge Toolbar Issue
+
+#### Easy Fix
 
 After installation of **Jeeeyul's Eclipse Themes**, You can find `Launch GTK 2.0 RC Wizard` from toolbar menu.
  
@@ -9,7 +11,7 @@ After installation of **Jeeeyul's Eclipse Themes**, You can find `Launch GTK 2.0
 This menu will shows a wizard that will download GTK 2.0 Runtime Configuration and ask restart eclipse.
 
 
-### Slightly Harder Fix
+#### Slightly Harder Fix
 
 Or paste below code into your terminal.
 ```bash
@@ -19,12 +21,12 @@ $ wget http://eclipse.jeeeyul.net/files/gtkrc-2.0 -O ~/.gtkrc-2.0
 Then restart your eclipse.
 
 
-### Result
+#### Result
 
 ![GTK Compact](images/gtk-compact.png)
 
 
-### Undoing
+#### Undoing
 
 What if you want to revert GTK configuration, Just remove `~/gtkrc-2.0` file.
 ```bash
