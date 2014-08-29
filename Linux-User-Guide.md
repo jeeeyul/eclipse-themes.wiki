@@ -55,3 +55,12 @@ export SWT_GTK3=0
 export UBUNTU_MENUPROXY=0
 ./eclipse -showlocation -clearPersistedState
 ```
+then make it executable:
+```bash
+$ chomd 700 start.sh
+```
+Then in Nautilus, Choose menu `Edit` > `Preference`. 
+In Executable Text Files section in `Behavior` tab,
+choose `Run executable text file...`
+
+Now you can double click `start.sh` to execute eclipse.
