@@ -50,7 +50,7 @@ $ ./eclipse -clearPersistedState
 ```
 
 Or you can insert follow lines into your `eclipse.ini"
-```ini
+```
 -clearPersistedState
 true
 ```
