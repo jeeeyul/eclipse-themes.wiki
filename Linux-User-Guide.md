@@ -49,7 +49,7 @@ Broken Toolbar can be fixed with avoiding workbench model cache.
 $ ./eclipse -clearPersistedState
 ```
 
-Or you can insert follow lines into your `eclipse.ini"
+Or you can insert follow lines into your `eclipse.ini`
 ```
 -clearPersistedState
 true
