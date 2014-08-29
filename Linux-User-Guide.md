@@ -37,3 +37,15 @@ $ rm ~/.gtkrc-2.0
 
 I am not good at linux and GTK. If you have better example or explanation. Please update this document.
 What if you defined better [.gtkrc-2.0](https://github.com/jeeeyul/jeeeyul.github.io/tree/master/files) then please make a pull request.
+
+## Broken Toolbar
+
+Recent GTK3 seems to have many problem with GTK2 compatibility, Eclipse and SWT.
+Broken Toolbar can be fixed with launch
+
+```bash
+#!/bin/bash
+export SWT_GTK3=0
+export UBUNTU_MENUPROXY=0
+./eclipse -showlocation -clearPersistedState
+```
