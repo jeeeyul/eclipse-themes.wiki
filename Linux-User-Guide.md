@@ -45,10 +45,9 @@ Broken Toolbar can be fixed with avoiding workbench model cache.
 ```bash
 $ ./eclipse -clearPersistedState
 ```
-However, What if you are using Ubuntu, You will notice menu is not working.
+However, What if you are using Ubuntu, You will notice that entire menu of eclipse is not working.
 
 So you have to create script `start.sh` like this:
-
 ```bash
 #!/bin/bash
 export SWT_GTK3=0
