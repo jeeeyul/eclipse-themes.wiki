@@ -41,7 +41,13 @@ What if you defined better [.gtkrc-2.0](https://github.com/jeeeyul/jeeeyul.githu
 ## Broken Toolbar
 
 Recent GTK3 seems to have many problem with GTK2 compatibility, Eclipse and SWT.
-Broken Toolbar can be fixed with launch
+Broken Toolbar can be fixed with avoiding workbench model cache.
+```bash
+$ ./eclipse -clearPersistedState
+```
+However, What if you are using Ubuntu, You will notice menu is not working.
+
+So you have to create script `start.sh` like this:
 
 ```bash
 #!/bin/bash
