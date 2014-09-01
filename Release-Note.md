@@ -1,4 +1,6 @@
 ## v2.1.9 (beta)
+* [x] [Theme Store](http://themes.jeeeyul.net) is Introduced!
+
 ### Named Colors
 There are several named colors that refers Eclipse Text Editor Preference:
 * jtexteditor-background
