@@ -1,6 +1,5 @@
-
 Recent GTK3 seems to have many problem with GTK2 compatibility, Eclipse and SWT.
-One of problem is that toolbar will be broken with customized runtime configuration for GTK2 and persistence mechanism of Eclipse Workbench Model.
+One of problem is that toolbar will be clipped with half height with customized runtime configuration for GTK2 when persistence mechanism of Eclipse Workbench Model.
 
 ### Fix
 Broken Toolbar can be fixed with avoiding workbench model cache.
