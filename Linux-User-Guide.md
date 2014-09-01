@@ -64,3 +64,8 @@ In Executable Text Files section in `Behavior` tab,
 choose `Run executable text file...`
 
 Now you can double click `start.sh` to execute eclipse.
+
+## Theme Store Problem
+```
+$ sudo apt-get install -y libwebkitgtk-1.0-0
+```
