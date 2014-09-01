@@ -1,4 +1,6 @@
-* [[Linux Huge Tool Bar Problem]]
+* [[Linux Huge Toolbar Problem]]
+* [[Linux Broken Toolbar Problem]]
+* [[Linux Theme Store Problem]]
 
 ## Broken Toolbar
 
