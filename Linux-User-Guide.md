@@ -1,4 +1,4 @@
-* [[Linux/Huge Toolbar Problem]]
+* [[Linux Huge Tool Bar Problem]]
 
 ## Broken Toolbar
 
