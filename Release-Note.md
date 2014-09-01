@@ -1,5 +1,9 @@
 ## v2.1.9 (beta)
+### New Features
 * [Theme Store](http://themes.jeeeyul.net) is Introduced!
+
+### Enhanced Features
+* You don't have to open new window or re-start eclipse to apply full effect anymore.
 
 ### Named Colors
 There are several named colors that refers Eclipse Text Editor Preference:
