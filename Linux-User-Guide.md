@@ -10,17 +10,6 @@ After installation of **Jeeeyul's Eclipse Themes**, You can find `Launch GTK 2.0
 
 This menu will shows a wizard that will download GTK 2.0 Runtime Configuration and ask restart eclipse.
 
-
-### Slightly Harder Fix
-
-Or paste below code into your terminal.
-```bash
-$ wget http://eclipse.jeeeyul.net/files/gtkrc-2.0 -O ~/.gtkrc-2.0
-```
-
-Then restart your eclipse.
-
-
 ### Result
 
 ![GTK Compact](images/gtk-compact.png)
