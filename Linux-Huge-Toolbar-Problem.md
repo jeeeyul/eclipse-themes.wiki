@@ -1,4 +1,4 @@
-Eclipse 4 on Linux GTK looks terrible. Main reason is to **Huge widget size**. You can fix it by defining gtk 2.0 layout.
+Eclipse 4 on Linux GTK looks terrible. Main reason is to **Huge widget size**. You can fix it by defining gtk 2.0 layout. And What if you are using Linux Mint, You will see horrible background of Toolbars.
 
 ### Easy Fix
 
