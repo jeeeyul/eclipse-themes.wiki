@@ -6,7 +6,7 @@ After installation of **Jeeeyul's Eclipse Themes**, You can find `Launch GTK 2.0
  
 ![Linux Menu](images/linux-fix-menu.png)
 
-This menu will shows a wizard that will download GTK 2.0 Runtime Configuration and ask restart eclipse.
+This menu will shows a wizard that will download GTK 2.0 Runtime Configuration and ask restart eclipse. Then choose a preset that you want to re-compute minimum tab height.
 
 ### Result
 
