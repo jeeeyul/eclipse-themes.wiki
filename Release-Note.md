@@ -12,19 +12,19 @@ You can also share your preset, favorite, leave some comment in real time.
 
 ### Drag Feedback
 
-Now you can customize drag feedback color.
+[#179](https://github.com/jeeeyul/eclipse-themes/issues/179) Now you can customize drag feedback color.
 
 ![Drag Feedbac](images/note-2.1.9/drag-feedback.png)
 
 ### Close Button Alignment
 
-Now you can set close button position as text baseline.
+[#148](https://github.com/jeeeyul/eclipse-themes/issues/148) Now you can set close button position as text baseline.
 
 ![close-button](images/note-2.1.9/close-button.png)
 
 ### Busy Part
 
-Now the title of busy parts will be shown as italic.
+[#178](https://github.com/jeeeyul/eclipse-themes/issues/178) Now the title of busy parts will be shown as italic.
 
 ![Busy Part](images/note-2.1.9/busy.png)
 
@@ -44,7 +44,7 @@ Section StyleText {
 
 ### Other Enhancements
 * You don't have to open new window or re-start eclipse to apply full effect anymore.
-* "#177":https://github.com/jeeeyul/eclipse-themes/issues/177 Linux user should not have to see broken(half clipped) toolbar anymore.
+* [#177](https://github.com/jeeeyul/eclipse-themes/issues/177) Linux user should not have to see broken(half clipped) toolbar anymore.
 
 
 ## v2.1.8
