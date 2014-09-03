@@ -26,7 +26,7 @@ Now you can set close button position as text baseline.
 
 Now the title of busy parts will be shown as italic.
 
-![Busy Part](images/note-2.1.9/busy-part.png)
+![Busy Part](images/note-2.1.9/busy.png)
 
 ### Named Colors
 There are several named colors that refers Eclipse Text Editor Preference:
