@@ -44,6 +44,7 @@ Section StyleText {
 
 ### Other Enhancements
 * You don't have to open new window or re-start eclipse to apply full effect anymore.
+* "#177":https://github.com/jeeeyul/eclipse-themes/issues/177 Linux user should not have to see broken(half clipped) toolbar anymore.
 
 
 ## v2.1.8
