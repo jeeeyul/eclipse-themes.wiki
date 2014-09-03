@@ -1,7 +1,12 @@
 ## v2.1.9 (beta)
 ### Theme Store was introduced!
 
+Theme store can be accessed by drop down menu.
+
 ![Theme Store Menu](images/note-2.1.9/store-menu.png)
+
+You can easily browse shared themes visually, and instantly apply it to your eclipse.
+You can also share your preset, favorite, leave some comment in real time.
 
 ![Theme Store](images/note-2.1.9/theme-store.png)
 
@@ -17,9 +22,11 @@ Now you can set close button position as text baseline.
 
 ![close-button](images/note-2.1.9/close-button.png)
 
+### Busy Part
 
-### Enhanced Features
-* You don't have to open new window or re-start eclipse to apply full effect anymore.
+Now the title of busy parts will be shown as italic.
+
+![Busy Part](images/note-2.1.9/busy-part.png)
 
 ### Named Colors
 There are several named colors that refers Eclipse Text Editor Preference:
@@ -34,6 +41,10 @@ Section StyleText {
    background: jtexteditor-background;
 }
 ```
+
+### Other Enhancements
+* You don't have to open new window or re-start eclipse to apply full effect anymore.
+
 
 ## v2.1.8
 * See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
