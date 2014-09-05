@@ -48,35 +48,8 @@ Section StyleText {
 ### Other Enhancements
 * You don't have to open new window or re-start eclipse to apply full effect anymore.
 * [#177](https://github.com/jeeeyul/eclipse-themes/issues/177) Linux user should not have to see broken(half clipped) toolbar anymore.
- * Now you can customize color of the status bar and perspective switcher.
+* Now you can customize color of the status bar and perspective switcher.
 
-
-## v2.1.8
-* See [All Fixed Issues](https://github.com/jeeeyul/eclipse-themes/issues?milestone=14&page=1&state=closed).
-* When there is not enough space to show all tab items, each tab item will be truncated to show more items as many as possible, looks like:
-
-![Truncate Tab Items](images/note-2.1.8/truncate.png)
-
-* There are new settings for it:
-
-![Truncate Tab Items](images/note-2.1.8/truncate-settings.png)
-
-* Now Mnemonics in tab items are rendered properly. 
-* Now importing user preset feature(.EPF) allows importing multiple files at once.
-* Built-in presets are categorized.
-* Mario's presets are added.
-* Drag handle is rendered more properly when it is placed on toolbar that has complex gradient background.
-* When customized ruler color setted for text editors, range indicator is looks much better now:
-
-![Ugly Range](images/note-2.1.8/ugly-range.png)
-
-![Pretty Range](images/note-2.1.8/pretty-range.png)
-
-* Now easily can re-write hue of all colors, It's very convenience when you create new preset which based on other one.
-
-![Re-write hue](images/note-2.1.8/rewrite-hue.png)
-
-* GDI Leaks are eleminated.
 
 - - -
 See [[Old Release Note]] also.
