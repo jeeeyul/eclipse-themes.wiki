@@ -1,4 +1,4 @@
-## v2.1.9 (beta)
+## v2.1.9
 
 * [See all fixed issues in this version](https://github.com/jeeeyul/eclipse-themes/issues?q=milestone%3A2.1.9+is%3Aclosed)
 
