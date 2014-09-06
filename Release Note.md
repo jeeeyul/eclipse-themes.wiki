@@ -1,3 +1,12 @@
+## v2.1.10
+
+### Rendering engine is isolated!
+
+Now All the css capabilities that are provided with my theme can work standalone.
+It means, you can stylize your e4 based app super easy.
+
+![e4](images/note-2.1.10/e4-app.png)
+
 ## v2.1.9
 
 * [See all fixed issues in this version](https://github.com/jeeeyul/eclipse-themes/issues?q=milestone%3A2.1.9+is%3Aclosed)
