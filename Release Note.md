@@ -10,6 +10,7 @@ It means, you can stylize your e4 based app super easy.
 ### Enhnaced
 
 * Now Empty Part Stack styles are applied without any delay.
+* Now You can stylize Forms. (Heading, Section, Hyperlinks)
 
 And Several minor bugs are gone.
 
