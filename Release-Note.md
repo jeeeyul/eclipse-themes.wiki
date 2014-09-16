@@ -1,4 +1,4 @@
-## v2.2 (Beta)
+## v2.2
 
 ### Rendering engine is isolated!
 
