@@ -12,4 +12,6 @@ As far as I experienced, donation is most easy way to contribute.
 
 ### Buy My iOS Apps
 
+You can also buy my apps from Apple App Store to support me:
+
 * [Remember the Days](https://itunes.apple.com/app/remember-the-days/id917932612)
