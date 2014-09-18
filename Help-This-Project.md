@@ -12,4 +12,4 @@ As far as I experienced, donation is most easy way to contribute.
 
 ## Buy My Apps
 
-* "Remember the Days":https://itunes.apple.com/app/remember-the-days/id917932612
+* [Remember the Days](https://itunes.apple.com/app/remember-the-days/id917932612)
