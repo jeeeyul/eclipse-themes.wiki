@@ -2,8 +2,8 @@ If you could not install through <b>Install Button</b>, you can try other method
 But I want you let me know, so I can fix the problems.
 
 ### Requirements:
-* Eclipse 4.2 to 4.4, Install theme 2.2.x.
-* Eclipse 4.5 or above, Install latest.
+* Eclipse 4.5 or above for latest version.
+* Eclipse 4.2 to 4.4, for ~2.2.x.
 * It is tested on MAC OSX, Win 7, Debian(Linux GTK)
 
 ### Alternative Install 1
@@ -21,6 +21,8 @@ http://eclipse.jeeeyul.net/update/
 4. Fill check "Jeeeyul's Themes" under the category "Jeeeyul's Themes", then click [Finish] Button.
 5. After installation, Open Preference Dialog Page, Choose "Appearance" node, then select "Jeeeyul's Theme - Chrome" as Theme.
 
+When you install the old version(for old eclipses), Don't forget uncheck ‘Show only the latest version of available software’. 
+
 ### Offline Installation
 1. You can download entire update site from https://github.com/jeeeyul/jeeeyul.github.io/releases.
 2. Download update site from link above and unzip it.
@@ -30,4 +32,3 @@ http://eclipse.jeeeyul.net/update/
 6. If you want, give a name for it.
 7. Press <kbd>OK</kbd> button.
 8. Now you can install.
-
