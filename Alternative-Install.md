@@ -2,7 +2,8 @@ If you could not install through <b>Install Button</b>, you can try other method
 But I want you let me know, so I can fix the problems.
 
 ### Requirements:
-* Eclipse 4.2 or above version
+* Eclipse 4.2 to 4.4, Install theme 2.2.x.
+* Eclipse 4.5 or above, Install latest.
 * It is tested on MAC OSX, Win 7, Debian(Linux GTK)
 
 ### Alternative Install 1
