@@ -19,7 +19,13 @@ What if you want to revert GTK configuration, Just remove `~/gtkrc-2.0` file.
 ```bash
 $ rm ~/.gtkrc-2.0
 ```
-
+### GTK 3
+You can tweak the CSS selector below for your theme in order to reduce the white space:
+```
+GtkToolbar#swt-toolbar-flat {
+    padding: 0px;
+}
+```
 ### Feedback
 
 I am not good at linux and GTK. If you have better example or explanation. Please update this document.
