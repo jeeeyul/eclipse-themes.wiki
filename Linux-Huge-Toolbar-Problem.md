@@ -20,7 +20,10 @@ What if you want to revert GTK configuration, Just remove `~/gtkrc-2.0` file.
 $ rm ~/.gtkrc-2.0
 ```
 ### GTK 3
-You can tweak the CSS selector below for your theme in order to reduce the white space:
+Eclipse Mars uses GTK3 by default if available in your system. 
+You'll need to add the bit below to your GTK3 theme files. They can usually by found under `/usr/share/themes` or `~/.themes`. The actual file depends on your theme, but most of them have a `gtk-3.0/gtk-widgets.css`.
+
+The [minimum Tab height is calculated](https://github.com/jeeeyul/swtend/blob/6b1c2e56a98be4ecdcb8c358f44aeefac7b83f07/net.jeeeyul.swtend/src/net/jeeeyul/swtend/SWTExtensions.java#L1300) based on this SWT component, so you can tweak it's CSS selector below to adjust it. For most of the themes just removing the padding should do the trick:
 ```
 GtkToolbar#swt-toolbar-flat {
     padding: 0px;
