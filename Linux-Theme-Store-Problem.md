@@ -1,4 +1,4 @@
-SWT Borwser dependency is pretty complex to common users.
+SWT Browser dependency is pretty complex to common users.
 Default installation of Ubuntu doesn't meet the requirements of SWT Browser Support.
 As a result Theme Store will not work.
 
