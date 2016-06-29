@@ -38,6 +38,6 @@ You may need [Eclipse Color Theme](http://eclipsecolorthemes.org) or [Nodeclipse
 
 There are several dark themes that are provided by others:
 * [Moonrise UI Theme](https://github.com/guari/eclipse-ui-theme)
-* Eclipse [Luna M6](http://download.eclipse.org/eclipse/downloads/drops4/S-4.4M6-201403061200/news/) ships `Dark Theme`.
+* Eclipse Luna ships `Dark Theme`.
 
 > If you find other solutions, then please add it.
