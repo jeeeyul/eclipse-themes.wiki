@@ -7,7 +7,7 @@ It means, you can stylize your e4 based app super easy.
 
 ![e4](images/note-2.1.10/e4-app.png)
 
-### Enhnaced
+### Enhanced
 
 * Now Empty Part Stack styles are applied without any delay.
 * Now You can stylize Forms. (Heading, Section, Hyperlinks)
