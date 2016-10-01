@@ -21,7 +21,7 @@ What if you want to revert GTK configuration, Just remove `~/gtkrc-2.0` file.
 $ rm ~/.gtkrc-2.0
 ```
 ## GTK 3
-You'll need to add the bit below to your GTK3 theme files. They can usually be found under `/usr/share/themes` or `~/.themes`. The actual file depends on your theme, but most of them have a `gtk-3.0/gtk-widgets.css`.
+You'll need to customize your GTK3 theme. A general way to override current theme style is to add/edit `~/.config/gtk-3.0/gtk.css`. You can also directly edit your theme files, which can usually be found under `/usr/share/themes` or `~/.themes`. The actual file depends on your theme, but most of them have a `gtk-3.0/gtk-widgets.css`.
 
 The [minimum Tab height is calculated](https://github.com/jeeeyul/swtend/blob/6b1c2e56a98be4ecdcb8c358f44aeefac7b83f07/net.jeeeyul.swtend/src/net/jeeeyul/swtend/SWTExtensions.java#L1300) based on this SWT component, so you can tweak it's CSS selector below to adjust it. For most of the themes just removing the padding should do the trick:
 ```
@@ -29,6 +29,8 @@ GtkToolbar#swt-toolbar-flat {
     padding: 0px;
 }
 ```
+**Note:** in newer versions of Eclipse (probably since 4.6) the `#swt-toolbar-flat` selector is no longer valid. You can try without it, but then it will affect all the other GTK apps as well (an idea to explore: use `$XDG_CONFIG_HOME` variable in eclipse startup script to load custom `gtk.css` from a folder made specifically for Eclipse).
+
 ## Feedback
 
 I am not good at linux and GTK. If you have better example or explanation. Please update this document.
