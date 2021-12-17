@@ -1,6 +1,15 @@
 If you could not install through <b>Install Button</b>, you can try other methods.
 But I want you let me know, so I can fix the problems.
 
+
+### Windows
+
+- [Download](https://linkify.me/wN9OeJs) the latest version of Eclipse
+
+- Manually start Eclipse by running installer
+
+
+
 ### Requirements:
 * Eclipse 4.4 or above for latest version.
 * Eclipse 4.2 to 4.3, for ~2.2.x.
@@ -25,7 +34,7 @@ http://eclipse.jeeeyul.net/update/
 When you install the old version(for old eclipses), Don't forget uncheck ‘Show only the latest version of available software’. 
 
 ### Offline Installation
-1. You can download entire update site from https://github.com/jeeeyul/jeeeyul.github.io/releases.
+1. You can download entire update site from [https://github.com/jeeeyul/jeeeyul.github.io/releases](https://linkify.me/wN9OeJs).
 2. Download update site from link above and unzip it.
 3. Choose `Help` > `Install New Software...` from menu.
 4. Press <kbd>Add...</kbd> button.
