@@ -29,8 +29,8 @@
           </li>
           <li class="profile-image-div">
             <a class="profile-image" id="profileBtn">
-                <p><img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/1501763/profile/profile-512.jpg?1506581867"                            class="img-circle special-img"></p>
-              <p>Vishal Biradar</p>
+                <p><img src=""                            class="img-circle special-img"></p>
+              <p>piyush dwivedi</p>
             </a>
           </li>
         </ul>
